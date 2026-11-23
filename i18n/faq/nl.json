@@ -75,8 +75,8 @@
  ["Wat kunnen bedrijven doen zolang er geen Spaanse AI-wet is?", "AI-systemen inventariseren, naar risico indelen, personeel opleiden, de richtsnoeren van AESIA gebruiken en de termijnen van de AI-Omnibus voor hoog risico volgen: december 2027 en augustus 2028."]
 ],
 "rd-centros-datos": [
- ["Is het Spaanse datacenterdecreet al goedgekeurd?", "Nog niet. Het is een ontwerp in spoedprocedure, met openbare consultatie van 27-8 tot 10-9-2026; goedkeuring door de Ministerraad wordt in november 2026 verwacht."],
- ["Voor welke datacenters zou het decreet gelden?", "Volgens de tekst van oktober voor datacenters met een aansluitvermogen van 10 MW of meer; de eisen voor digitale soevereiniteit ongeacht het vermogen."],
+ ["Is het Spaanse datacenterdecreet al goedgekeurd?", "Ja. Het is koninklijk besluit 1032/2026, goedgekeurd door de Ministerraad op 20-11-2026 en bekendgemaakt in het BOE op 21-11-2026. Het is van kracht sinds 22-11-2026."],
+ ["Voor welke datacenters geldt het decreet?", "Voor datacenters met een aansluitvermogen van 10 MW of meer; de eisen voor digitale soevereiniteit ongeacht het vermogen."],
  ["Wat gebeurt er als een datacenter niet aan de eisen voldoet?", "Vergunningen voor netaansluiting worden niet verleend of reeds verleende vergunningen vervallen."]
 ]
 }

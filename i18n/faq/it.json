@@ -75,8 +75,8 @@
  ["Cosa conviene fare finché non c'è una legge spagnola sull'IA?", "Censire i sistemi di IA, classificarli per rischio, formare il personale, usare le linee guida dell'AESIA e seguire le scadenze dell'Omnibus IA per l'alto rischio: dicembre 2027 e agosto 2028."]
 ],
 "rd-centros-datos": [
- ["Il decreto spagnolo sui data center è stato approvato?", "Non ancora. È un progetto in procedura d'urgenza, con consultazione pubblica dal 27-8 al 10-9-2026; l'approvazione in Consiglio dei ministri è prevista per novembre 2026."],
- ["A quali data center si applicherebbe il decreto?", "Secondo il testo di ottobre, a quelli con potenza di accesso pari o superiore a 10 MW; i requisiti di sovranità digitale, indipendentemente dalla potenza."],
+ ["Il decreto spagnolo sui data center è stato approvato?", "Sì. È il regio decreto 1032/2026, approvato in Consiglio dei ministri il 20-11-2026 e pubblicato nel BOE il 21-11-2026. È in vigore dal 22-11-2026."],
+ ["A quali data center si applica il decreto?", "A quelli con potenza di accesso pari o superiore a 10 MW; i requisiti di sovranità digitale, indipendentemente dalla potenza."],
  ["Cosa succede se un data center non rispetta i requisiti?", "Non vengono concessi i permessi di accesso e connessione alla rete elettrica, o si perdono quelli già concessi."]
 ]
 }

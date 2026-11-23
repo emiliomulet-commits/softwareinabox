@@ -212,11 +212,11 @@
  "rd-centros-datos": [
   [
    "¿Está aprobado el real decreto de centros de datos?",
-   "Todavía no. Es un proyecto tramitado por vía urgente, con audiencia pública del 27-8 al 10-9-2026; su aprobación en Consejo de Ministros está prevista para noviembre de 2026."
+   "Sí. Es el Real Decreto 1032/2026, aprobado en Consejo de Ministros el 20-11-2026 y publicado en el BOE el 21-11-2026. Está en vigor desde el 22-11-2026."
   ],
   [
-   "¿A qué centros de datos se aplicaría el real decreto?",
-   "Según el texto de octubre, a los de 10 MW o más de potencia de acceso; los requisitos de soberanía digital, con independencia de la potencia."
+   "¿A qué centros de datos se aplica el real decreto?",
+   "A los de 10 MW o más de potencia de acceso; los requisitos de soberanía digital, con independencia de la potencia."
   ],
   [
    "¿Qué pasa si un centro de datos no cumple los requisitos?",

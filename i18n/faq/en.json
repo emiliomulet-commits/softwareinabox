@@ -212,11 +212,11 @@
  "rd-centros-datos": [
   [
    "Has Spain's data centre decree been approved?",
-   "Not yet. It is a draft processed under the urgent procedure, with a public hearing from 27-8 to 10-9-2026; approval by the Council of Ministers is expected in November 2026."
+   "Yes. It is Royal Decree 1032/2026, approved by the Council of Ministers on 20-11-2026 and published in the BOE on 21-11-2026. It has been in force since 22-11-2026."
   ],
   [
-   "Which data centres would the decree apply to?",
-   "Under the October text, those with an access capacity of 10 MW or more; the digital sovereignty requirements apply regardless of capacity."
+   "Which data centres does the decree apply to?",
+   "Those with an access capacity of 10 MW or more; the digital sovereignty requirements apply regardless of capacity."
   ],
   [
    "What happens if a data centre does not meet the requirements?",

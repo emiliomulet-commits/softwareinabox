@@ -75,8 +75,8 @@
  ["Que faire en attendant une loi espagnole sur l'IA ?", "Recenser les systèmes d'IA, les classer par niveau de risque, former le personnel, utiliser les guides de l'AESIA et suivre les échéances de l'Omnibus IA pour le haut risque : décembre 2027 et août 2028."]
 ],
 "rd-centros-datos": [
- ["Le décret espagnol sur les centres de données est-il adopté ?", "Pas encore. C'est un projet en procédure d'urgence, soumis à consultation publique du 27-8 au 10-9-2026 ; son adoption en Conseil des ministres est prévue pour novembre 2026."],
- ["À quels centres de données s'appliquerait le décret ?", "Selon le texte d'octobre, à ceux d'une puissance d'accès de 10 MW ou plus ; les exigences de souveraineté numérique, quelle que soit la puissance."],
+ ["Le décret espagnol sur les centres de données est-il adopté ?", "Oui. C'est le décret royal 1032/2026, approuvé en Conseil des ministres le 20-11-2026 et publié au BOE le 21-11-2026. Il est en vigueur depuis le 22-11-2026."],
+ ["À quels centres de données s'applique le décret ?", "À ceux d'une puissance d'accès de 10 MW ou plus ; les exigences de souveraineté numérique, quelle que soit la puissance."],
  ["Que se passe-t-il si un centre de données ne respecte pas les exigences ?", "Les autorisations d'accès et de raccordement au réseau électrique ne sont pas accordées, ou celles déjà accordées sont perdues."]
 ]
 }

@@ -17,8 +17,9 @@ EU = {
      "La <b>CNIL</b> est l'autorité de contrôle unique ; elle publie référentiels, recommandations et lignes directrices sur les cookies.",
      "Procédure de sanction simplifiée pour les dossiers les moins graves (amendes jusqu'à 20 000 €)."]),
    ("Ce qu'il faut retenir",
-     "La CNIL est l'une des autorités les plus actives sur les cookies : le 1-9-2025, elle a infligé 325 M€ à Google et 150 M€ à Shein. Toute bannière doit permettre de refuser aussi facilement que d'accepter. Pour les cas transfrontaliers, le nouveau règlement de procédure s'applique à partir du 2-4-2027.")]),
+     "La CNIL est l'une des autorités les plus actives sur les cookies : le 1-9-2025, elle a infligé 325 M€ à Google et 150 M€ à Shein. Toute bannière doit permettre de refuser aussi facilement que d'accepter. Le 18-11-2026, la CNIL a aussi sanctionné une entreprise de 5 M€ pour avoir conservé en clair les mots de passe de ses clients (article 32 du RGPD). Pour les cas transfrontaliers, le nouveau règlement de procédure s'applique à partir du 2-4-2027.")]),
  "src": [("France", "CNIL : amendes à Google et Shein (3-9-2025)", "https://cnil.fr/fr/regulation-des-cookies-la-cnil-poursuit-le-plan-daction-initie-en-2019-et-prononce-deux-amendes"),
+        ("France", "CNIL : sanction de 5 M€, mots de passe en clair (18-11-2026)", "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros"),
          ("France", "Loi n° 78-17 Informatique et Libertés (Légifrance)", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460")],
  "R": [("<dt>Espagne</dt><dd>Loi organique 3/2018 (LOPDGDD) · AEPD</dd>", "<dt>France</dt><dd>Loi Informatique et Libertés · CNIL</dd>"),
        ("En Espagne, de nombreuses procédures de l'AEPD commencent par une violation et finissent par examiner toute la gestion de la protection des données.",
@@ -85,10 +86,10 @@ NAT = {
      "La qualification <b>SecNumCloud</b> de l'ANSSI est exigée pour les données sensibles de l'État (doctrine « cloud au centre »).",
      "Pour les données de santé, l'hébergeur doit être certifié <b>HDS</b>."]),
    ("NIS2",
-     "La loi « Résilience », qui transpose NIS2, a été examinée à l'Assemblée nationale les 9 et 10-11-2026. Le vote solennel est prévu le 17-11-2026, puis une commission mixte paritaire. L'ANSSI a publié son référentiel (ReCyF) et ouvert un pré-enregistrement pour environ 15 000 entités. Il n'existe pas d'équivalent français de la certification ENS.")],
+     "L'Assemblée nationale a adopté la loi « Résilience », qui transpose NIS2, le 17-11-2026, par 464 voix contre 64. Une commission mixte paritaire doit encore accorder les textes du Sénat et de l'Assemblée. L'ANSSI a publié son référentiel (ReCyF) et ouvert un pré-enregistrement pour environ 15 000 entités. Il n'existe pas d'équivalent français de la certification ENS.")],
    srctitle=SRC, srcs=[("ANSSI", "SecNumCloud", "https://cyber.gouv.fr/secnumcloud"),
                        ("ANSSI", "MonEspaceNIS2", "https://monespacenis2.cyber.gouv.fr/"),
-                       ("Leto", "Loi Résilience : examen à l'Assemblée et vote le 17-11-2026", "https://www.leto.legal/news/nis-2-loi-resilience-assemblee-article-16-bis-supprime-vote-17-novembre-2026")])},
+                       ("Leto", "Loi Résilience : adoptée à l'Assemblée le 17-11-2026 (464 voix contre 64)", "https://www.leto.legal/news/nis-2-loi-resilience-adoptee-assemblee-464-voix-17-novembre-2026")])},
 "ley-gobernanza-ia": {"sec": S_("France", "Et en France ?", [
    ("Pas encore de loi d'application", [
      "Le projet DDADUE, qui doit désigner les autorités de l'AI Act, n'était pas adopté en novembre 2026.",

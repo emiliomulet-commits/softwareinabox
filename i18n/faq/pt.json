@@ -75,8 +75,8 @@
  ["O que convém fazer enquanto não houver lei espanhola de IA?", "Inventariar os sistemas de IA, classificá-los por risco, formar o pessoal, usar os guias da AESIA e acompanhar os prazos do Omnibus sobre IA para alto risco: dezembro de 2027 e agosto de 2028."]
 ],
 "rd-centros-datos": [
- ["O decreto espanhol dos centros de dados já foi aprovado?", "Ainda não. É um projeto tramitado com urgência, com audiência pública de 27-8 a 10-9-2026; a aprovação em Conselho de Ministros está prevista para novembro de 2026."],
- ["A que centros de dados se aplicaria o decreto?", "Segundo o texto de outubro, aos de 10 MW ou mais de potência de acesso; os requisitos de soberania digital, independentemente da potência."],
+ ["O decreto espanhol dos centros de dados já foi aprovado?", "Sim. É o Real Decreto 1032/2026, aprovado em Conselho de Ministros a 20-11-2026 e publicado no BOE a 21-11-2026. Está em vigor desde 22-11-2026."],
+ ["A que centros de dados se aplica o decreto?", "Aos de 10 MW ou mais de potência de acesso; os requisitos de soberania digital, independentemente da potência."],
  ["O que acontece se um centro de dados não cumprir os requisitos?", "Não são concedidas as licenças de acesso e ligação à rede elétrica, ou perdem-se as já concedidas."]
 ]
 }
