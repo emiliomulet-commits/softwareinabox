@@ -32130,14 +32130,6 @@
   ]
  },
  {
-  "id": "9fdfd81ac7",
-  "src": "Esta política explica cómo tratamos los datos personales de quienes visitan www.softwareinabox.eu, cognitiv.softwareinabox.eu, argos.softwareinabox.eu, datos.softwareinabox.eu y dentaldata.softwareinabox.eu o nos escriben a través de ellos, conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).",
-  "kind": "html",
-  "pages": [
-   "privacidad.html"
-  ]
- },
- {
   "id": "a660d3aeaa",
   "src": "1. Responsable del tratamiento",
   "kind": "html",
@@ -32243,24 +32235,8 @@
   ]
  },
  {
-  "id": "9a7a7d1f0d",
-  "src": "Asistente de la web de Dental Data (dentaldata.softwareinabox.eu)",
-  "kind": "html",
-  "pages": [
-   "privacidad.html"
-  ]
- },
- {
   "id": "484c39873d",
   "src": "El texto de las preguntas que usted escribe y la conversación en curso; la dirección IP, solo para limitar el número de preguntas diarias",
-  "kind": "html",
-  "pages": [
-   "privacidad.html"
-  ]
- },
- {
-  "id": "ef74464621",
-  "src": "Responder a sus preguntas sobre Dental Data y evitar abusos del servicio",
   "kind": "html",
   "pages": [
    "privacidad.html"
@@ -32323,14 +32299,6 @@
   ]
  },
  {
-  "id": "cbf1bbf6fb",
-  "src": "No elaboramos perfiles, no tomamos decisiones automatizadas con efectos jurídicos y no usamos sus datos con fines publicitarios. Las respuestas de los asistentes de ARGOS y de Dental Data las genera un sistema de inteligencia artificial, tienen carácter informativo y no constituyen asesoramiento jurídico ni clínico.",
-  "kind": "html",
-  "pages": [
-   "privacidad.html"
-  ]
- },
- {
   "id": "081707a026",
   "src": "3. Cuánto tiempo los conservamos",
   "kind": "html",
@@ -32381,14 +32349,6 @@
  {
   "id": "f066260ab8",
   "src": "<b>FormSubmit</b> (envío a nuestro correo de los mensajes de los formularios).",
-  "kind": "html",
-  "pages": [
-   "privacidad.html"
-  ]
- },
- {
-  "id": "a6c20420ec",
-  "src": "<b>Cloudflare, Inc.</b> (Cloudflare Workers, servidor intermedio de los asistentes de ARGOS y Dental Data) y <b>Anthropic</b> (modelo de IA que genera las respuestas del asistente). Las preguntas se envían al modelo sin datos de identificación y no las conservamos; le pedimos que no incluya datos personales en ellas.",
   "kind": "html",
   "pages": [
    "privacidad.html"
