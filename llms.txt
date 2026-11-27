@@ -5,7 +5,7 @@
 ## Productos
 - [COGNITIV](https://cognitiv.softwareinabox.eu/): servidor de IA soberano sobre Lenovo ThinkSystem; inferencia 100 % dentro del perímetro del cliente; módulos CORE, VAULT, HUB, NEXUS y TRACE.
 - [ARGOS](https://argos.softwareinabox.eu/): agente de IA que reta a los sistemas de información frente al RGPD, el EHDS y el Reglamento de IA y emite el informe como credencial verificable.
-- [Espacios de datos federados](https://datos.softwareinabox.eu/): conectores Eclipse EDC y Pontus-X, contratos ODRL, credenciales Gaia-X; primer vertical: clínicas dentales con IA sobre Microsoft Azure.
+- [Espacios de datos federados](https://datos.softwareinabox.eu/): conectores Eclipse EDC y Pontus-X, contratos ODRL, credenciales Gaia-X.
 
 ## Regulación UE
 - [Regulación UE para la cadena tecnológica · Software in a Box](https://www.softwareinabox.eu/regulacion/): La norma ya está aquí. Su negocio, también. Radar de 18 normas europeas, ficha completa de la Cloud and AI Development Act (CADA), calendario 2025–2030 y autodiagnóstico. También en inglés (versión UE), francés, alemán, neerlandés, portugués, italiano, danés, francés (Bélgica), neerlandés (Bélgica) (/en/regulacion/…).
