@@ -74,11 +74,13 @@ NAT = {
    ("E-factuur", [
      "B2B is nog <b>vrijwillig</b> en vraagt instemming van de afnemer.",
      "B2G is verplicht via Peppol of Digipoort.",
-     "Het kabinet besloot op 11-9-2026 tot een binnenlandse B2B-verplichting vanaf <b>1-7-2030</b> en e-reporting vanaf 2031, op basis van EN 16931.",
-     "Peppol wordt aanbevolen, maar er is nog geen definitief besluit; consultatie in het vierde kwartaal van 2026."]),
+     "Het kabinet besloot op 11-9-2026 tot een binnenlandse B2B-verplichting vanaf <b>1-7-2030</b> en binnenlandse e-reporting vanaf 2031, op basis van EN 16931.",
+     "Het conceptwetsvoorstel lag van 18-11 tot 16-12-2026 in internetconsultatie. Digitale rapportage geldt vanaf 1-7-2030 voor intracommunautaire en vanaf 1-7-2031 voor binnenlandse handelingen. Peppol wordt aanbevolen, maar er is nog geen definitief besluit."]),
    ("Als u ook in Spanje verkoopt",
      "Voor Spaanse zakelijke klanten gelden de Spaanse termijnen (oktober 2027 en 2028). Een systeem dat EN 16931 en Peppol ondersteunt, dekt beide landen.")],
    srctitle=SRC, srcs=[("Analyse", "Sovos: verplichte e-facturatie vanaf juli 2030", "https://sovos.com/regulatory-updates/global-vat/netherlands-confirms-plans-for-mandatory-e-invoicing-from-july-2030/"),
+                       ("Analyse", "KPMG Meijburg: consultatie e-facturatie en digitale rapportage (20-11-2026)", "https://www.meijburg.nl/sites/default/files/2026-11/consultatie-e-facturatie-en-digitale-rapportage-btw-nov-2026.pdf"),
+                       ("Analyse", "KPMG Meijburg: consultatie e-facturatie en digitale rapportage (20-11-2026)", "https://www.meijburg.nl/sites/default/files/2026-11/consultatie-e-facturatie-en-digitale-rapportage-btw-nov-2026.pdf"),
                        ("Analyse", "Fiscal Requirements: B2B blijft vrijwillig in 2026", "https://www.fiscal-requirements.com/news/5786-dutch-b2b-e-invoicing-voluntary-in-2026-mandates-vida-timeline-and-compliance-rules")])},
 "ens": {"sec": S_("Nederland", "En in Nederland?", [
    ("Overheid", [

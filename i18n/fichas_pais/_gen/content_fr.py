@@ -86,10 +86,10 @@ NAT = {
      "La qualification <b>SecNumCloud</b> de l'ANSSI est exigée pour les données sensibles de l'État (doctrine « cloud au centre »).",
      "Pour les données de santé, l'hébergeur doit être certifié <b>HDS</b>."]),
    ("NIS2",
-     "L'Assemblée nationale a adopté la loi « Résilience », qui transpose NIS2, le 17-11-2026, par 464 voix contre 64. Une commission mixte paritaire doit encore accorder les textes du Sénat et de l'Assemblée. L'ANSSI a publié son référentiel (ReCyF) et ouvert un pré-enregistrement pour environ 15 000 entités. Il n'existe pas d'équivalent français de la certification ENS.")],
+     "Le Parlement a définitivement adopté la loi « Résilience », qui transpose NIS2 : l'Assemblée nationale le 14-12-2026, le Sénat le 15-12-2026. Elle doit encore être promulguée et publiée au Journal officiel. Les décrets sont annoncés d'ici 7 à 9 mois. L'ANSSI a publié son référentiel (ReCyF) et ouvert un pré-enregistrement pour environ 15 000 entités. Il n'existe pas d'équivalent français de la certification ENS.")],
    srctitle=SRC, srcs=[("ANSSI", "SecNumCloud", "https://cyber.gouv.fr/secnumcloud"),
                        ("ANSSI", "MonEspaceNIS2", "https://monespacenis2.cyber.gouv.fr/"),
-                       ("Leto", "Loi Résilience : adoptée à l'Assemblée le 17-11-2026 (464 voix contre 64)", "https://www.leto.legal/news/nis-2-loi-resilience-adoptee-assemblee-464-voix-17-novembre-2026")])},
+                       ("Assemblée nationale", "Loi Résilience : dossier législatif (adoption définitive le 15-12-2026)", "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731")])},
 "ley-gobernanza-ia": {"sec": S_("France", "Et en France ?", [
    ("Pas encore de loi d'application", [
      "Le projet DDADUE, qui doit désigner les autorités de l'AI Act, n'était pas adopté en novembre 2026.",

@@ -1981,6 +1981,865 @@
   ]
  },
  {
+  "id": "a36fa380cb",
+  "src": "Ficha completa más abajo",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e9ac6034f4",
+  "src": "<span class=\"th\">Nube y soberanía</span><span class=\"badge b-pro\" style=\"margin-left:auto\">Propuesta / en tramitación</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "09ae884e63",
+  "src": "<a href=\"#cada\">CADA</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f88cce55a8",
+  "src": "Cloud and AI Development Act · COM(2026) 502",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "93bf708c09",
+  "src": "Cuatro niveles de garantía de soberanía para comprar nube e IA en el sector público, evaluación de riesgos obligatoria y plan para triplicar la capacidad de centros de datos.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2ef01f05fb",
+  "src": "<span class=\"layer l-cog\">COGNITIV</span><span class=\"layer l-arg\">ARGOS</span><span class=\"layer l-dat\">Espacios de datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "dbcebe4a4c",
+  "src": "<i style=\"background:#C8411B\"></i>Fabr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a8c4bb2980",
+  "src": "<i style=\"background:#C8411B\"></i>Mayor.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b4ef07893c",
+  "src": "<i style=\"background:#C8411B\"></i>Integr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cab877649a",
+  "src": "<i style=\"background:#D9A520\"></i>Cliente",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "195c8823e7",
+  "src": "Guía completa · España",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5d7e7a7d2f",
+  "src": "<span class=\"th\">Inteligencia artificial</span><span class=\"badge b-gra\" style=\"margin-left:auto\">Aplicación gradual</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2f28e8e8e0",
+  "src": "<a href=\"/regulacion/ai-act/\">AI Act</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e76a5089aa",
+  "src": "Reglamento (UE) 2024/1689 de Inteligencia Artificial",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/ai-act/index.html"
+  ]
+ },
+ {
+  "id": "42aa673ad4",
+  "src": "Regula sistemas y modelos de IA según su riesgo. El Digital Omnibus aplaza las obligaciones de alto riesgo del Anexo III al 2-12-2027 (productos regulados, 2028).",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "632348d288",
+  "src": "<span class=\"layer l-cog\">COGNITIV</span><span class=\"layer l-arg\">ARGOS</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "326b0db79b",
+  "src": "<i style=\"background:#D9A520\"></i>Mayor.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "41b79d6054",
+  "src": "<i style=\"background:#C8411B\"></i>Cliente",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a6442b01a1",
+  "src": "<span class=\"th\">Datos</span><span class=\"badge b-gra\" style=\"margin-left:auto\">Aplicación gradual</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "681313f438",
+  "src": "<a href=\"/regulacion/data-act/\">Data Act</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d439501094",
+  "src": "Reglamento (UE) 2023/2854 de Datos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/data-act/index.html"
+  ]
+ },
+ {
+  "id": "788ac01856",
+  "src": "Acceso a datos de productos conectados, cambio de proveedor cloud y salvaguardas frente al acceso de terceros países a datos no personales.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d3c74dcb69",
+  "src": "<span class=\"layer l-dat\">Espacios de datos</span><span class=\"layer l-cog\">COGNITIV</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "26b3f8689d",
+  "src": "<span class=\"th\">Ciberseguridad</span><span class=\"badge b-gra\" style=\"margin-left:auto\">Aplicación gradual</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7973da50f1",
+  "src": "<a href=\"/regulacion/cra/\">CRA</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "787c21fad9",
+  "src": "Reglamento de Ciberresiliencia (UE) 2024/2847",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e5c4bf81f5",
+  "src": "Requisitos de ciberseguridad para todo producto con elementos digitales, hardware o software, con obligaciones a lo largo de la cadena de distribución.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1a87e66feb",
+  "src": "<span class=\"layer l-arg\">ARGOS</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e7b396ecae",
+  "src": "<i style=\"background:#D9A520\"></i>Integr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fb412eac6c",
+  "src": "<i style=\"background:#F1D98A\"></i>Cliente",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cd4de03832",
+  "src": "<span class=\"th\">Ciberseguridad</span><span class=\"badge b-esp\" style=\"margin-left:auto\">Pendiente en España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4864fd8290",
+  "src": "<a href=\"/regulacion/nis2/\">NIS2</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "66222e2ed0",
+  "src": "Directiva (UE) 2022/2555",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "559b4d4255",
+  "src": "Gestión de riesgos, notificación de incidentes y seguridad de la cadena de suministro para entidades esenciales e importantes, incluidos nube, centros de datos y servicios gestionados.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c1e3633eca",
+  "src": "<i style=\"background:#D9A520\"></i>Fabr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cae7771835",
+  "src": "<span class=\"th\">Ciberseguridad</span><span class=\"badge b-pro\" style=\"margin-left:auto\">Propuesta / en tramitación</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e89cb3c952",
+  "src": "<a href=\"/regulacion/csa2-eucs/\">CSA2 · EUCS</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "19645d9e77",
+  "src": "Propuesta de nuevo Reglamento de Ciberseguridad (20-1-2026) y esquema EUCS",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3efebd18e3",
+  "src": "Refuerza ENISA, agiliza la certificación y permite designar proveedores de alto riesgo de terceros países y obligar a retirar sus componentes, con multas de hasta el 7 % de la facturación mundial. El EUCS sigue bloqueado.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ee7fdf27fa",
+  "src": "Ficha completa",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c97c93aff9",
+  "src": "<span class=\"th\">Ciberseguridad</span><span class=\"badge b-vig\" style=\"margin-left:auto\">En vigor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "834ca2cfdd",
+  "src": "<a href=\"/regulacion/dora/\">DORA</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2dd71fcfc5",
+  "src": "Reglamento (UE) 2022/2554 de resiliencia operativa digital",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5725409204",
+  "src": "Resiliencia operativa del sector financiero y supervisión directa de proveedores TIC críticos: 19 designados en noviembre de 2025, entre ellos los grandes hiperescalares.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5d8123eb18",
+  "src": "<i style=\"background:#F1D98A\"></i>Mayor.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b6fffb4885",
+  "src": "<span class=\"th\">Producto y mercado</span><span class=\"badge b-gra\" style=\"margin-left:auto\">Aplicación gradual</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ae6b751ed3",
+  "src": "<a href=\"/regulacion/dma-nube/\">DMA · nube</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "73366d3efd",
+  "src": "Ley de Mercados Digitales aplicada a la nube",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0770db00b5",
+  "src": "La Comisión designó a AWS y Azure guardianes de acceso por sus servicios de nube (8-12-2026). Tienen seis meses para cumplir interoperabilidad, portabilidad y no autopreferencia.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "89aa0f4fa4",
+  "src": "<a href=\"/regulacion/ehds/\">EHDS</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "474c7a13d9",
+  "src": "Espacio Europeo de Datos Sanitarios · Reglamento (UE) 2025/327",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5f7ad30803",
+  "src": "Uso primario y secundario de datos de salud. Organismos de acceso y entornos de tratamiento seguro serán probablemente actividades de orden público en la CADA (nivel 2+).",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ed66d6c69d",
+  "src": "<span class=\"layer l-dat\">Espacios de datos</span><span class=\"layer l-cog\">COGNITIV</span><span class=\"layer l-arg\">ARGOS</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "76d26d99dd",
+  "src": "<span class=\"th\">Datos</span><span class=\"badge b-vig\" style=\"margin-left:auto\">En vigor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "740d4240a9",
+  "src": "<a href=\"/regulacion/rgpd-omnibus/\">RGPD + Digital Omnibus</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5a46c89d63",
+  "src": "Reglamento (UE) 2016/679 y propuesta de Digital Omnibus",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2cc5b1ff2a",
+  "src": "El RGPD sigue siendo la base. El Digital Omnibus propone consolidar normas de datos en el Data Act y ajustar el RGPD; esos cambios están contestados por el EDPB y el SEPD.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9b509f2c6b",
+  "src": "<span class=\"layer l-arg\">ARGOS</span><span class=\"layer l-cog\">COGNITIV</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d8c428de74",
+  "src": "<a href=\"/regulacion/data-union/\">Data Union Strategy</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8db04a090c",
+  "src": "Estrategia de la Unión de Datos (19-11-2025)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6e2dbda705",
+  "src": "Orienta la política de datos a la implementación: Data Labs que conectan espacios de datos con AI Factories, 100 M€ adicionales para espacios de datos desde 2026 y la CADA como acción emblemática.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0537463135",
+  "src": "<span class=\"layer l-dat\">Espacios de datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3d1aef2a46",
+  "src": "<i style=\"background:#F1D98A\"></i>Fabr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "326453cb01",
+  "src": "<a href=\"/regulacion/chips-act/\">Chips Act 2.0</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "687779f295",
+  "src": "Propuesta COM(2026) 504",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/chips-act/index.html"
+  ]
+ },
+ {
+  "id": "9b2adfcc17",
+  "src": "Parte del mismo Paquete de Soberanía Tecnológica que la CADA: refuerzo de la cadena europea de semiconductores.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1a6b1af396",
+  "src": "<i style=\"background:#F1D98A\"></i>Integr.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fe3ae62569",
+  "src": "<span class=\"th\">Producto y mercado</span><span class=\"badge b-vig\" style=\"margin-left:auto\">En vigor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d54a20efca",
+  "src": "<a href=\"/regulacion/ecodiseno-servidores/\">Ecodiseño servidores</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8fc79796d4",
+  "src": "Reglamento (UE) 2019/424 (en revisión)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1f5e27c478",
+  "src": "Eficiencia de fuentes de alimentación, rendimiento activo, información de materiales, desmontaje y borrado seguro para reutilización. La revisión y el Anexo I de la CADA anticipan requisitos más exigentes.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4497fd8f8a",
+  "src": "<span class=\"th\">España</span><span class=\"badge b-vig\" style=\"margin-left:auto\">En vigor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4888acd151",
+  "src": "<a href=\"/regulacion/raee/\">RAEE</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1fbb1be802",
+  "src": "RD 110/2015 de residuos de aparatos eléctricos y electrónicos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ed8d983275",
+  "src": "Productores e importadores se registran, declaran y financian la gestión de residuos; los distribuidores recogen equipos usados en determinados supuestos.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3f67c797c0",
+  "src": "<span class=\"th\">España</span><span class=\"badge b-esp\" style=\"margin-left:auto\">Pendiente en España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4d43e12d9c",
+  "src": "<a href=\"/regulacion/factura-electronica/\">Factura electrónica · VERI*FACTU</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cee65cb2e2",
+  "src": "RD 238/2026 y Orden HAC/1028/2026",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "74d12b704c",
+  "src": "Factura electrónica B2B obligatoria desde el 6-10-2027 para quien supere 8 M€ y desde el 6-10-2028 para el resto. VERI*FACTU, con aplazamiento previsto a octubre de 2028.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "75029205db",
+  "src": "<a href=\"/regulacion/ens/\">ENS</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c79b9f621c",
+  "src": "Esquema Nacional de Seguridad · RD 311/2022",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6365c6c947",
+  "src": "Obligatorio para el sector público y sus proveedores tecnológicos. Es hoy la llave del mercado público cloud español y el puente natural hacia el reconocimiento CADA mientras no exista el EUCS.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a94c510427",
+  "src": "<a href=\"/regulacion/ley-gobernanza-ia/\">Ley de gobernanza de la IA</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f7ec8b3f47",
+  "src": "Proyecto de Ley Orgánica (caducado con la disolución de las Cortes, 6-10-2026)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9d80407135",
+  "src": "Adaptaba el AI Act: AESIA como autoridad principal, sandbox, sanciones y uso de IA en el sector público estatal. Decayó con la disolución de las Cortes; el AI Act se aplica igualmente, pero sin régimen sancionador nacional.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "68ad21abd9",
+  "src": "<span class=\"layer l-cog\">COGNITIV</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "31d97a0556",
+  "src": "<a href=\"/regulacion/rd-centros-datos/\">RD centros de datos</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "bc17016fd6",
+  "src": "Real Decreto 1032/2026 de centros de datos (BOE 21-11-2026)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8940e75323",
+  "src": "Para centros de 10 MW o más: el 80 % del consumo con renovables de la misma hora, clase A en eficiencia energética e hídrica y, para sistemas públicos de categoría alta, datos solo en la UE. En vigor desde el 22-11-2026; recurrido ante el Supremo, que no lo ha suspendido.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4c6eb74f62",
+  "src": "Todas las fichas y guías de la sección",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b13550424b",
+  "src": "<a href=\"/regulacion/ai-act/\">AI Act</a> <span class=\"mini\">· Reglamento (UE) 2024/1689 de Inteligencia Artificial</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5162a3d62f",
+  "src": "<a href=\"/regulacion/data-act/\">Data Act</a> <span class=\"mini\">· Reglamento (UE) 2023/2854 de Datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "bbe14fb9e3",
+  "src": "<a href=\"/regulacion/cra/\">CRA</a> <span class=\"mini\">· Reglamento de Ciberresiliencia (UE) 2024/2847</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d1d350fab6",
+  "src": "<a href=\"/regulacion/nis2/\">NIS2</a> <span class=\"mini\">· Directiva (UE) 2022/2555</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3b1cd2f4ba",
+  "src": "<a href=\"/regulacion/csa2-eucs/\">CSA2 · EUCS</a> <span class=\"mini\">· Propuesta de nuevo Reglamento de Ciberseguridad (20-1-2026) y esquema EUCS</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "16beb7f6a9",
+  "src": "<a href=\"/regulacion/dora/\">DORA</a> <span class=\"mini\">· Reglamento (UE) 2022/2554 de resiliencia operativa digital</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "58a3652db9",
+  "src": "<a href=\"/regulacion/dma-nube/\">DMA · nube</a> <span class=\"mini\">· Ley de Mercados Digitales aplicada a la nube</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a2a6f389c5",
+  "src": "<a href=\"/regulacion/ehds/\">EHDS</a> <span class=\"mini\">· Espacio Europeo de Datos Sanitarios · Reglamento (UE) 2025/327</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cf3f927ec0",
+  "src": "<a href=\"/regulacion/rgpd-omnibus/\">RGPD + Digital Omnibus</a> <span class=\"mini\">· Reglamento (UE) 2016/679 y propuesta de Digital Omnibus</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ac2d6ea3aa",
+  "src": "<a href=\"/regulacion/data-union/\">Data Union Strategy</a> <span class=\"mini\">· Estrategia de la Unión de Datos (19-11-2025)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "02526098f3",
+  "src": "<a href=\"/regulacion/chips-act/\">Chips Act 2.0</a> <span class=\"mini\">· Propuesta COM(2026) 504</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e2c98d0463",
+  "src": "<a href=\"/regulacion/ecodiseno-servidores/\">Ecodiseño servidores</a> <span class=\"mini\">· Reglamento (UE) 2019/424 (en revisión)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d02fde0e0a",
+  "src": "<a href=\"/regulacion/raee/\">RAEE</a> <span class=\"mini\">· RD 110/2015 de residuos de aparatos eléctricos y electrónicos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ded31351fb",
+  "src": "<a href=\"/regulacion/factura-electronica/\">Factura electrónica · VERI*FACTU</a> <span class=\"mini\">· RD 238/2026 y Orden HAC/1028/2026</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "46a8f532fc",
+  "src": "<a href=\"/regulacion/ens/\">ENS</a> <span class=\"mini\">· Esquema Nacional de Seguridad · RD 311/2022</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1877cd7f8e",
+  "src": "<a href=\"/regulacion/ley-gobernanza-ia/\">Ley de gobernanza de la IA</a> <span class=\"mini\">· Proyecto de Ley Orgánica (caducado con la disolución de las Cortes, 6-10-2026)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1dc30b5562",
+  "src": "<a href=\"/regulacion/rd-centros-datos/\">RD centros de datos</a> <span class=\"mini\">· Real Decreto 1032/2026 de centros de datos (BOE 21-11-2026)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
   "id": "dd7b02f344",
   "src": "Calendario regulatorio 2025–2030",
   "kind": "html",
@@ -2099,6 +2958,428 @@
   ]
  },
  {
+  "id": "8788b8a933",
+  "src": "DORA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/dora/index.html"
+  ]
+ },
+ {
+  "id": "c266c02269",
+  "src": "Aplicación",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/data-act/index.html",
+   "regulacion/cra/index.html",
+   "regulacion/dora/index.html",
+   "regulacion/dma-nube/index.html",
+   "regulacion/ehds/index.html",
+   "regulacion/rgpd-omnibus/index.html",
+   "regulacion/ecodiseno-servidores/index.html"
+  ]
+ },
+ {
+  "id": "f330afe9d0",
+  "src": "Integrador / MSP, Industria cliente final",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ee0ada525a",
+  "src": "Aplicación general",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3ba911e3f9",
+  "src": "Fabricante, Integrador / MSP, Industria cliente final",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f002f37531",
+  "src": "19 proveedores TIC críticos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d9883de9ab",
+  "src": "Datos y Omnibus",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d91e1ddd09",
+  "src": "Data Union Strategy y Digital Omnibus",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9f5e79ca1a",
+  "src": "Toda la cadena",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b03839787e",
+  "src": "Propuesta CSA2",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/csa2-eucs/index.html"
+  ]
+ },
+ {
+  "id": "658eadf4fb",
+  "src": "Fabricante, Mayorista / distribuidor",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f10e87a13d",
+  "src": "Hoja de Ruta de Soberanía Digital",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5f32c981b0",
+  "src": "Acuerdo provisional Omnibus IA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "193cf615b1",
+  "src": "PLO de gobernanza de la IA a las Cortes",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a8bb01072f",
+  "src": "CADA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4ee54dbd3c",
+  "src": "Propuesta COM(2026) 502",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9e1c498be8",
+  "src": "Mercado",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/ehds/index.html",
+   "regulacion/ens/index.html"
+  ]
+ },
+ {
+  "id": "67898f1490",
+  "src": "DMA: AWS y Azure, conclusión preliminar",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "38deabc2f1",
+  "src": "Fabricante, Mayorista / distribuidor, Integrador / MSP",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "412a2ede0f",
+  "src": "Poderes de supervisión de la Oficina de IA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8dbbeb3d9a",
+  "src": "Audiencia RD centros de datos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d2980a9e21",
+  "src": "Notificación de vulnerabilidades e incidentes",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/cra/index.html"
+  ]
+ },
+ {
+  "id": "425af6e76a",
+  "src": "Orden HAC/1028/2026 factura electrónica",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ed6316311b",
+  "src": "Mayorista / distribuidor, Integrador / MSP, Industria cliente final",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "249b36920e",
+  "src": "Disolución de las Cortes: decae el PLO de IA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0161757c07",
+  "src": "Proyecto de informe conjunto en el Parlamento",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c11ebd8f52",
+  "src": "Aprobado el RD de centros de datos (BOE 21-11)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "aff79b9905",
+  "src": "Informe de progreso del Consejo",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "dad06b5dea",
+  "src": "Marcado de contenido generado",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ed367d5f54",
+  "src": "Fabricante, Integrador / MSP",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "028cde19b2",
+  "src": "DMA: AWS y Azure designados guardianes de acceso",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "280fe9eecb",
+  "src": "Cambio de proveedor sin cargos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fbe0aa8a9e",
+  "src": "<b>Mar. 2027</b>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "585e057630",
+  "src": "Votación en comisión del Parlamento",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9738a6f0c1",
+  "src": "Actos de ejecución EHDS",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5b372796ae",
+  "src": "Transposición NIS2 en España, tras las elecciones",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7ee6bb2d47",
+  "src": "Contratos anteriores a sept. 2025",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9946b53d14",
+  "src": "<b>4T 2027</b> <span class=\"mini\">(estimación)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "342b40c0f7",
+  "src": "Objetivo de acuerdo político",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cd8ea4f5c1",
+  "src": "Alto riesgo (Anexo III)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4dc5a7c977",
+  "src": "Requisitos esenciales, SBOM, importadores y distribuidores",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b890707695",
+  "src": "<b>2028</b> <span class=\"mini\">(estimación)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0ef106b6f6",
+  "src": "Publicación y entrada en vigor (estimación)",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9563238f7c",
+  "src": "<b>Oct. 2028</b>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/factura-electronica/index.html"
+  ]
+ },
+ {
+  "id": "574c02b431",
+  "src": "VERI*FACTU",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/factura-electronica/index.html"
+  ]
+ },
+ {
+  "id": "6ab11b3db4",
+  "src": "<b>2029</b> <span class=\"mini\">(estimación)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "96d3c67597",
+  "src": "Aplicación, autoridades y primeras evaluaciones de riesgo",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "63ac1f3b34",
+  "src": "<b>2029–2030</b> <span class=\"mini\">(estimación)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "918aa7ec14",
+  "src": "Primeras licitaciones con niveles y pico de migraciones",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "96e5120525",
+  "src": "<b>2030</b> <span class=\"mini\">(estimación)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3a75254600",
+  "src": "66.900 M€ de inversión en centros de datos en España",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
   "id": "31ccca8754",
   "src": "Matriz de impacto",
   "kind": "html",
@@ -2208,6 +3489,294 @@
  {
   "id": "9d272a1721",
   "src": "Lo que más cambia",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ac88a33cd0",
+  "src": "<b>CADA</b><br><span class=\"mini\">Nube y soberanía</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "86d8e76fc4",
+  "src": "Compra pública por niveles; evidencia repartida en la cadena",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1e8b3e7549",
+  "src": "<b>AI Act</b><br><span class=\"mini\">Inteligencia artificial</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1b578fd881",
+  "src": "Clasificación de riesgo y documentación de datos y modelos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f5619c33bb",
+  "src": "<b>Data Act</b><br><span class=\"mini\">Datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cf355536eb",
+  "src": "Portabilidad y fin de los cargos por cambio de proveedor",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "efec22d06c",
+  "src": "<b>CRA</b><br><span class=\"mini\">Ciberseguridad</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2676e6f29c",
+  "src": "Obligaciones directas para importadores y distribuidores",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c420ec4a1c",
+  "src": "<b>NIS2</b><br><span class=\"mini\">Ciberseguridad</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "894cdc44ce",
+  "src": "Seguridad de la cadena de suministro y notificación",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e43ce56000",
+  "src": "<b>CSA2 · EUCS</b><br><span class=\"mini\">Ciberseguridad</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ead8ea2ba9",
+  "src": "Proveedores de alto riesgo y certificación cloud",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b7a09ce348",
+  "src": "<b>DORA</b><br><span class=\"mini\">Ciberseguridad</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "dc72fd3eae",
+  "src": "Cláusulas de salida y auditoría en finanzas",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0c586514c4",
+  "src": "<b>DMA · nube</b><br><span class=\"mini\">Producto y mercado</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2221a7b3fd",
+  "src": "Interoperabilidad y licencias en nube",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c582ebd08e",
+  "src": "<b>EHDS</b><br><span class=\"mini\">Datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1fab713bcf",
+  "src": "Infraestructura sanitaria soberana",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "70ec35ee87",
+  "src": "<b>RGPD + Digital Omnibus</b><br><span class=\"mini\">Datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0119571565",
+  "src": "Base de toda la gobernanza del dato",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fe948c785c",
+  "src": "<b>Data Union Strategy</b><br><span class=\"mini\">Datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e85d990906",
+  "src": "Financiación y prioridad de los espacios de datos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5a0e7ab9db",
+  "src": "<b>Chips Act 2.0</b><br><span class=\"mini\">Nube y soberanía</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "66ff81330c",
+  "src": "Seguridad de suministro de chips",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "21eeb33930",
+  "src": "<b>Ecodiseño servidores</b><br><span class=\"mini\">Producto y mercado</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4e83f4a8ca",
+  "src": "Eficiencia y circularidad del hardware",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e1bbfbd3ef",
+  "src": "<b>RAEE</b><br><span class=\"mini\">España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "83df5b720d",
+  "src": "Responsabilidad ampliada del productor",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "017fafec66",
+  "src": "<b>Factura electrónica · VERI*FACTU</b><br><span class=\"mini\">España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "07742174e9",
+  "src": "Adaptación de software de gestión",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fc8ec199fe",
+  "src": "<b>ENS</b><br><span class=\"mini\">España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "17a713795a",
+  "src": "Certificación puente hacia la CADA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "27a3ef9279",
+  "src": "<b>Ley de gobernanza de la IA</b><br><span class=\"mini\">España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f8dc4bc9fe",
+  "src": "Aplicación nacional del AI Act",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b5ad0e81bf",
+  "src": "<b>RD centros de datos</b><br><span class=\"mini\">España</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "401901275e",
+  "src": "Energía y permisos para centros de datos",
   "kind": "html",
   "pages": [
    "regulacion/index.html"
@@ -4051,6 +5620,470 @@
   ]
  },
  {
+  "id": "f1c34c0322",
+  "src": "Caso 01",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4fc9d6089f",
+  "src": "Copia de seguridad de nivel 2 para un hospital público",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f2a36a8112",
+  "src": "<span>Integrador</span><span>Mayorista</span><span>Fabricante</span><span>Cliente: salud</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3e254d29c1",
+  "src": "Un integrador regional quiere ofrecer copia de seguridad gestionada a un hospital. La evaluación de riesgos clasifica la historia clínica como actividad de orden público: nivel 2 mínimo.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f14a683b74",
+  "src": "Centro de datos establecido en la UE con personal en la UE",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e53eeb37c8",
+  "src": "Almacenamiento y software de protección con soporte avanzado desde la UE",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ad47f92455",
+  "src": "Consola de gestión sin telemetría fuera de Europa",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "bb1dcbc15b",
+  "src": "SBOM de los componentes",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9ed5211550",
+  "src": "ENS categoría alta mientras no exista el certificado europeo",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0a6ebebfdd",
+  "src": "<b>Resultado · </b>Con una configuración de referencia del mayorista y un operador regional con nivel acreditado, el expediente se prepara en semanas en lugar de meses.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d20be10441",
+  "src": "Caso 02",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "880225fe79",
+  "src": "Una diputación provincial se convierte en dos mercados",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c98037884a",
+  "src": "<span>Cliente: sector público</span><span>Integrador</span><span>Mayorista</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "11f7a11a5c",
+  "src": "Gestión tributaria, RR. HH., sede electrónica y atención a municipios. Primera evaluación de riesgos hacia 2029 (escenario base).",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "29b71c1796",
+  "src": "Tributos y algunos registros: probablemente orden público → nivel 2",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "03b314f659",
+  "src": "RR. HH., gestión documental y web institucional → nivel 1",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "42e15fd11c",
+  "src": "El integrador que conoce la evaluación antes del pliego propone una arquitectura mixta",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e1e73a34a3",
+  "src": "El mayorista con ambas configuraciones validadas respalda varias ofertas",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "191142f438",
+  "src": "<b>Resultado · </b>Un mercado de nivel 1 abierto a casi todos y otro de nivel 2 donde solo compiten quienes tengan configuración y evidencia listas.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "eec6549cff",
+  "src": "Caso 03",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1ac799597d",
+  "src": "Integrador de 60 empleados ante su primera licitación CADA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "82b4cba5ec",
+  "src": "<span>Integrador pyme</span><span>Mayorista</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b743052ace",
+  "src": "Especializado en ERP y servicios gestionados para industria y administración local. El pliego de 2029 exige nivel 1 para el servicio principal y nivel 2 para copia y recuperación.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "940b760169",
+  "src": "Nivel 1 propio: establecido en España, datos en centro nacional, subcontratistas declarados",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "bd7800e495",
+  "src": "Nivel 2: necesita operador acreditado, productos con soporte y telemetría UE y auditoría",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "47c36a8dc8",
+  "src": "Con configuración de referencia del mayorista, solo paga la auditoría de su operación",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "09633797d9",
+  "src": "Sin ella, se presenta en consorcio o como subcontratista",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f226af0c7e",
+  "src": "<b>Resultado · </b>La diferencia entre competir o subcontratar la marca el mayorista que elija.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8725547ca1",
+  "src": "Caso 04",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c38b47404a",
+  "src": "Fabricante no europeo de almacenamiento ante el canal ibérico",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2aee22f842",
+  "src": "<span>Fabricante</span><span>Mayorista</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2b41dfd0ed",
+  "src": "Producto técnicamente líder, gestión desde consola cloud en EE. UU. y soporte avanzado desde fuera de la UE.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "77885b0aa1",
+  "src": "Hoy: solo apto para nivel 1",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7e7fab275e",
+  "src": "Activa región de gestión europea y modo desconectado",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c47dba4a02",
+  "src": "Soporte de 2.º y 3.º nivel desde la UE, con accesos registrados",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d459500e43",
+  "src": "Publica SBOM y política de vulnerabilidades CRA",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "167b73c1f5",
+  "src": "Rellena la ficha de soberanía y la entrega al mayorista",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f273af75cb",
+  "src": "<b>Resultado · </b>Pasa a sostener servicios de nivel 2 y el canal lo recomienda frente a competidores que no publican su ficha.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "04332f3a60",
+  "src": "Caso 05",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9414fc8abc",
+  "src": "Industria con visión artificial en planta",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "21782fcee3",
+  "src": "<span>Cliente: industria</span><span>Integrador</span><span>Fabricante</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "321263a232",
+  "src": "Un fabricante de componentes quiere IA de control de calidad con imágenes de producción y datos de máquinas conectadas.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ec00c0036c",
+  "src": "AI Act: clasificar el caso de uso y documentar datos y modelo",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2c0ba50bcd",
+  "src": "Data Act: derecho de acceso a los datos de las máquinas conectadas",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ad3b6f723d",
+  "src": "Ejecutar el modelo en planta: el dato no sale del perímetro",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b6c0eed8c6",
+  "src": "Compartir indicadores con proveedores mediante un espacio de datos con políticas ODRL",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1bc7477e83",
+  "src": "Si es entidad NIS2: evaluación CADA voluntaria de sus servicios",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "331cfb825a",
+  "src": "<b>Resultado · </b>IA doblemente conforme y datos compartidos sin entregarlos: ventaja frente a clientes que auditan su cadena.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9f6d8bcbae",
+  "src": "<span class=\"layer l-cog\">COGNITIV</span><span class=\"layer l-dat\">Espacios de datos</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "97613241cb",
+  "src": "Caso 06",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "317c0e6b26",
+  "src": "Banco mediano revisa sus contratos cloud",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "62fbf333b6",
+  "src": "<span>Cliente: finanzas</span><span>Integrador</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5519bf6cef",
+  "src": "DORA exige cláusulas de localización, acceso, auditoría y salida; el Data Act elimina los cargos por cambio desde el 12-1-2027.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "73127f21fa",
+  "src": "Registro de proveedores TIC y criticidad",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "d463fc3f34",
+  "src": "Un único paquete de evidencias DORA + CADA para cada proveedor",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "3d1afbf92d",
+  "src": "Plan de salida probado con las cláusulas tipo del Data Act",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b7d2c7cb7c",
+  "src": "IA sobre datos de clientes en local o en infraestructura UE",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e6a5ca27ee",
+  "src": "<b>Resultado · </b>El cumplimiento deja de ser un cuestionario por norma y pasa a ser un expediente reutilizable.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
   "id": "06437e4ff6",
   "src": "Oportunidades de negocio",
   "kind": "html",
@@ -4093,6 +6126,286 @@
  {
   "id": "b42635cd2a",
   "src": "<span class=\"mini\">Mercado mayorista en España</span><b>+15,1 %</b><span class=\"mut\">de crecimiento en 2025, por encima de 8.200 M€ (CONTEXT)</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7194a07aa5",
+  "src": "Repatriación de cargas",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "42137487dc",
+  "src": "Coste, control, CADA y Data Act devuelven cargas a entornos privados, híbridos o regionales: servidores, almacenamiento, redes y protección de datos.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "557b40fce4",
+  "src": "<span>Fabricante</span><span>Integrador / MSP</span><span>Mayorista / distribuidor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7c35800d10",
+  "src": "Nube privada y alternativas de virtualización",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b36e39a9ef",
+  "src": "El cierre del VCSP de Broadcom y los cambios de licencias empujan a evaluar plataformas alternativas, orientables desde el inicio a niveles de garantía.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "cc3cc7bbf0",
+  "src": "<span>Mayorista / distribuidor</span><span>Integrador / MSP</span><span>Fabricante</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "dd9a5917e5",
+  "src": "IA local",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "46c2b700eb",
+  "src": "La respuesta más directa a los niveles 2–3 para usos de IA: servidores con aceleradores, almacenamiento rápido y orquestación de modelos abiertos.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8fd65f74d3",
+  "src": "<span>Fabricante</span><span>Mayorista / distribuidor</span><span>Integrador / MSP</span><span>Industria cliente final</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "80bbc31eb7",
+  "src": "Centros de datos regionales y edge",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "29f471be47",
+  "src": "Energía, frío, racks, servidores y redes; plantas, hospitales y nodos de espacios de datos encajan con la capilaridad del canal.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "ff0bde612a",
+  "src": "<span>Fabricante</span><span>Mayorista / distribuidor</span><span>Integrador / MSP</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4e4a976f2d",
+  "src": "Hardware europeo y eficiente",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f37c34595f",
+  "src": "Arts. 14 y 32 de la CADA y la revisión del ecodiseño premian fabricación en la UE y eficiencia.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "633f1c7556",
+  "src": "<span>Fabricante</span><span>Mayorista / distribuidor</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b7b5673501",
+  "src": "Expediente de soberanía como servicio",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "230ae80e96",
+  "src": "Inventarios, flujos de datos, subcontratistas, cadena de software: servicio recurrente reutilizable en licitaciones y auditorías.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6d781dc6cc",
+  "src": "<span>Integrador / MSP</span><span>Mayorista / distribuidor</span><span>Industria cliente final</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8248bd7b7c",
+  "src": "Servicios gestionados de nivel 2",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6217c4c525",
+  "src": "MSP con herramientas que mantienen los datos en la UE y SOC peninsular: el perfil del canal más afectado y que más crece.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "b13d886b23",
+  "src": "<span>Integrador / MSP</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6a23db91b9",
+  "src": "Inventario de datos exportables, personalizaciones, cláusulas y pruebas de portabilidad, con documentación para el expediente.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1532c48308",
+  "src": "<span>Integrador / MSP</span><span>Industria cliente final</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1fb541b5f5",
+  "src": "Marketplaces y ofertas privadas",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "be173aed80",
+  "src": "Reventa y ofertas multiparte en 30 mercados europeos; los partners generarán el 59 % de las ventas de marketplace hacia 2030.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f2c7d505ec",
+  "src": "<span>Mayorista / distribuidor</span><span>Fabricante</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "a5ba616ed2",
+  "src": "Financiación y pago por uso",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "e0df9e5ef1",
+  "src": "Renting y modelos as-a-service para repartir la inversión de proyectos de nivel 2–3.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "2f41e24a91",
+  "src": "<span>Mayorista / distribuidor</span><span>Industria cliente final</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8d33c5b95c",
+  "src": "Consorcios y fondos europeos",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "9432ce683e",
+  "src": "Financiación de Europa Digital, Horizonte Europa, CDTI y Red.es para pilotos de pilas abiertas, espacios de datos e IA soberana.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8a8e3f9c1e",
+  "src": "<span>Integrador / MSP</span><span>Fabricante</span><span>Industria cliente final</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "59f4b58591",
+  "src": "Formación y talento",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "4226d8edff",
+  "src": "Itinerarios de soberanía, AI Act y CRA para el canal: arquitectos, especialistas en cumplimiento y auditores.",
+  "kind": "html",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7708e06a9f",
+  "src": "<span>Mayorista / distribuidor</span><span>Integrador / MSP</span>",
   "kind": "html",
   "pages": [
    "regulacion/index.html"
@@ -5301,15 +7614,6 @@
   ]
  },
  {
-  "id": "8788b8a933",
-  "src": "DORA",
-  "kind": "jsonld",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/dora/index.html"
-  ]
- },
- {
   "id": "f29f8ef81d",
   "src": "Espacio Europeo de Datos Sanitarios",
   "kind": "jsonld",
@@ -5420,6 +7724,102 @@
   ]
  },
  {
+  "id": "04d395f3f5",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 3, Integrador / MSP 3, Industria cliente final 2",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "0900dd8629",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 2, Integrador / MSP 3, Industria cliente final 3",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "5dd3a5e613",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 3, Integrador / MSP 2, Industria cliente final 1",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1e307f694f",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 2, Mayorista / distribuidor 2, Integrador / MSP 3, Industria cliente final 3",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "047fda5a5c",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 2, Integrador / MSP 2, Industria cliente final 1",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "c5f4ef1cc7",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 2, Mayorista / distribuidor 1, Integrador / MSP 3, Industria cliente final 3",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "f011037ae0",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 2, Mayorista / distribuidor 2, Integrador / MSP 2, Industria cliente final 2",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "8132d698b9",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 2, Mayorista / distribuidor 1, Integrador / MSP 2, Industria cliente final 3",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "1b30fc25cf",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 1, Mayorista / distribuidor 1, Integrador / MSP 2, Industria cliente final 2",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "6e144b14b9",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 2, Integrador / MSP 1, Industria cliente final 1",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "7a4a22a495",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 3, Mayorista / distribuidor 3, Integrador / MSP 1, Industria cliente final 1",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "28c12c37a9",
+  "src": "Impacto por eslabón, sobre 3: Fabricante 2, Mayorista / distribuidor 3, Integrador / MSP 3, Industria cliente final 3",
+  "kind": "attr",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
   "id": "4b0816bbd5",
   "src": "Cerrar",
   "kind": "attr",
@@ -5469,30 +7869,6 @@
   ]
  },
  {
-  "id": "f88cce55a8",
-  "src": "Cloud and AI Development Act · COM(2026) 502",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "a36fa380cb",
-  "src": "Ficha completa más abajo",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "93bf708c09",
-  "src": "Cuatro niveles de garantía de soberanía para comprar nube e IA en el sector público, evaluación de riesgos obligatoria y plan para triplicar la capacidad de centros de datos.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "7adbff91c4",
   "src": "Propuesta de la Comisión",
   "kind": "js",
@@ -5502,24 +7878,8 @@
   ]
  },
  {
-  "id": "0161757c07",
-  "src": "Proyecto de informe conjunto en el Parlamento",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "0045f99383",
   "src": "4T 2027",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "342b40c0f7",
-  "src": "Objetivo de acuerdo político",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -5566,57 +7926,8 @@
   ]
  },
  {
-  "id": "86d8e76fc4",
-  "src": "Compra pública por niveles; evidencia repartida en la cadena",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "195c8823e7",
-  "src": "Guía completa · España",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "e76a5089aa",
-  "src": "Reglamento (UE) 2024/1689 de Inteligencia Artificial",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/ai-act/index.html"
-  ]
- },
- {
-  "id": "42aa673ad4",
-  "src": "Regula sistemas y modelos de IA según su riesgo. El Digital Omnibus aplaza las obligaciones de alto riesgo del Anexo III al 2-12-2027 (productos regulados, 2028).",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "412a2ede0f",
-  "src": "Poderes de supervisión de la Oficina de IA",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "65a8da02b0",
   "src": "Marcado de contenido generado (tras Omnibus)",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "cd8ea4f5c1",
-  "src": "Alto riesgo (Anexo III)",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -5649,47 +7960,6 @@
  {
   "id": "c1e45f5499",
   "src": "Como responsable del despliegue: supervisión humana, registros, transparencia.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "1b578fd881",
-  "src": "Clasificación de riesgo y documentación de datos y modelos",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "d439501094",
-  "src": "Reglamento (UE) 2023/2854 de Datos",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/data-act/index.html"
-  ]
- },
- {
-  "id": "788ac01856",
-  "src": "Acceso a datos de productos conectados, cambio de proveedor cloud y salvaguardas frente al acceso de terceros países a datos no personales.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ee0ada525a",
-  "src": "Aplicación general",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "280fe9eecb",
-  "src": "Cambio de proveedor sin cargos",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -5730,30 +8000,6 @@
  {
   "id": "4efabd8766",
   "src": "Palanca para salir de un proveedor sin cargos desde 2027.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "cf355536eb",
-  "src": "Portabilidad y fin de los cargos por cambio de proveedor",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "787c21fad9",
-  "src": "Reglamento de Ciberresiliencia (UE) 2024/2847",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "e5c4bf81f5",
-  "src": "Requisitos de ciberseguridad para todo producto con elementos digitales, hardware o software, con obligaciones a lo largo de la cadena de distribución.",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -5808,30 +8054,6 @@
   ]
  },
  {
-  "id": "2676e6f29c",
-  "src": "Obligaciones directas para importadores y distribuidores",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "66222e2ed0",
-  "src": "Directiva (UE) 2022/2555",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "559b4d4255",
-  "src": "Gestión de riesgos, notificación de incidentes y seguridad de la cadena de suministro para entidades esenciales e importantes, incluidos nube, centros de datos y servicios gestionados.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "19067bc4c2",
   "src": "Fin 2026",
   "kind": "js",
@@ -5880,41 +8102,8 @@
   ]
  },
  {
-  "id": "894cdc44ce",
-  "src": "Seguridad de la cadena de suministro y notificación",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "ad82583556",
   "src": "CSA2 · EUCS",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/csa2-eucs/index.html"
-  ]
- },
- {
-  "id": "19645d9e77",
-  "src": "Propuesta de nuevo Reglamento de Ciberseguridad (20-1-2026) y esquema EUCS",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "3efebd18e3",
-  "src": "Refuerza ENISA, agiliza la certificación y permite designar proveedores de alto riesgo de terceros países y obligar a retirar sus componentes, con multas de hasta el 7 % de la facturación mundial. El EUCS sigue bloqueado.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b03839787e",
-  "src": "Propuesta CSA2",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
@@ -5951,53 +8140,6 @@
   "kind": "js",
   "pages": [
    "regulacion/index.html"
-  ]
- },
- {
-  "id": "ead8ea2ba9",
-  "src": "Proveedores de alto riesgo y certificación cloud",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ee7fdf27fa",
-  "src": "Ficha completa",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "2dd71fcfc5",
-  "src": "Reglamento (UE) 2022/2554 de resiliencia operativa digital",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "5725409204",
-  "src": "Resiliencia operativa del sector financiero y supervisión directa de proveedores TIC críticos: 19 designados en noviembre de 2025, entre ellos los grandes hiperescalares.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "c266c02269",
-  "src": "Aplicación",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/data-act/index.html",
-   "regulacion/cra/index.html",
-   "regulacion/dora/index.html",
-   "regulacion/dma-nube/index.html",
-   "regulacion/ehds/index.html",
-   "regulacion/rgpd-omnibus/index.html",
-   "regulacion/ecodiseno-servidores/index.html"
   ]
  },
  {
@@ -6041,14 +8183,6 @@
   ]
  },
  {
-  "id": "dc72fd3eae",
-  "src": "Cláusulas de salida y auditoría en finanzas",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "6b3d2ecc49",
   "src": "DMA · nube",
   "kind": "js",
@@ -6058,28 +8192,21 @@
   ]
  },
  {
-  "id": "73366d3efd",
-  "src": "Ley de Mercados Digitales aplicada a la nube",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "f342699270",
-  "src": "Conclusión preliminar de la Comisión (25-6-2026): AWS y Azure deben designarse guardianes de acceso. Si se confirma, seis meses para cumplir interoperabilidad, portabilidad y no autopreferencia.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "9d56062b95",
   "src": "Conclusión preliminar",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/dma-nube/index.html"
+  ]
+ },
+ {
+  "id": "afad0b4187",
+  "src": "Designación",
+  "kind": "js",
+  "pages": [
+   "regulacion/index.html",
+   "regulacion/csa2-eucs/index.html"
   ]
  },
  {
@@ -6109,30 +8236,6 @@
  {
   "id": "f98780ba86",
   "src": "Mejores condiciones de portabilidad.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "2221a7b3fd",
-  "src": "Interoperabilidad y licencias en nube",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "474c7a13d9",
-  "src": "Espacio Europeo de Datos Sanitarios · Reglamento (UE) 2025/327",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "5f7ad30803",
-  "src": "Uso primario y secundario de datos de salud. Organismos de acceso y entornos de tratamiento seguro serán probablemente actividades de orden público en la CADA (nivel 2+).",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -6179,32 +8282,8 @@
   ]
  },
  {
-  "id": "1fab713bcf",
-  "src": "Infraestructura sanitaria soberana",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "31bddc6e85",
   "src": "RGPD + Digital Omnibus",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "5a46c89d63",
-  "src": "Reglamento (UE) 2016/679 y propuesta de Digital Omnibus",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "2cc5b1ff2a",
-  "src": "El RGPD sigue siendo la base. El Digital Omnibus propone consolidar normas de datos en el Data Act y ajustar el RGPD; esos cambios están contestados por el EDPB y el SEPD.",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -6251,36 +8330,12 @@
   ]
  },
  {
-  "id": "0119571565",
-  "src": "Base de toda la gobernanza del dato",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "6601633c33",
   "src": "Data Union Strategy",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/data-union/index.html"
-  ]
- },
- {
-  "id": "8db04a090c",
-  "src": "Estrategia de la Unión de Datos (19-11-2025)",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "6e2dbda705",
-  "src": "Orienta la política de datos a la implementación: Data Labs que conectan espacios de datos con AI Factories, 100 M€ adicionales para espacios de datos desde 2026 y la CADA como acción emblemática.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6325,37 +8380,12 @@
   ]
  },
  {
-  "id": "e85d990906",
-  "src": "Financiación y prioridad de los espacios de datos",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "f45236cf26",
   "src": "Chips Act 2.0",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/chips-act/index.html"
-  ]
- },
- {
-  "id": "687779f295",
-  "src": "Propuesta COM(2026) 504",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/chips-act/index.html"
-  ]
- },
- {
-  "id": "9b2adfcc17",
-  "src": "Parte del mismo Paquete de Soberanía Tecnológica que la CADA: refuerzo de la cadena europea de semiconductores.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6383,36 +8413,12 @@
   ]
  },
  {
-  "id": "66ff81330c",
-  "src": "Seguridad de suministro de chips",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "252430bb73",
   "src": "Ecodiseño servidores",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/ecodiseno-servidores/index.html"
-  ]
- },
- {
-  "id": "8fc79796d4",
-  "src": "Reglamento (UE) 2019/424 (en revisión)",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "1f5e27c478",
-  "src": "Eficiencia de fuentes de alimentación, rendimiento activo, información de materiales, desmontaje y borrado seguro para reutilización. La revisión y el Anexo I de la CADA anticipan requisitos más exigentes.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6456,30 +8462,6 @@
   ]
  },
  {
-  "id": "4e83f4a8ca",
-  "src": "Eficiencia y circularidad del hardware",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "1fbb1be802",
-  "src": "RD 110/2015 de residuos de aparatos eléctricos y electrónicos",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ed8d983275",
-  "src": "Productores e importadores se registran, declaran y financian la gestión de residuos; los distribuidores recogen equipos usados en determinados supuestos.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "2e1c6c33e0",
   "src": "Registro y financiación de la gestión de residuos.",
   "kind": "js",
@@ -6512,36 +8494,12 @@
   ]
  },
  {
-  "id": "83df5b720d",
-  "src": "Responsabilidad ampliada del productor",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "b187796154",
   "src": "Factura electrónica · VERI*FACTU",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/factura-electronica/index.html"
-  ]
- },
- {
-  "id": "cee65cb2e2",
-  "src": "RD 238/2026 y Orden HAC/1028/2026",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "74d12b704c",
-  "src": "Factura electrónica B2B obligatoria desde el 6-10-2027 para quien supere 8 M€ y desde el 6-10-2028 para el resto. VERI*FACTU, con aplazamiento previsto a octubre de 2028.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6611,30 +8569,6 @@
   ]
  },
  {
-  "id": "07742174e9",
-  "src": "Adaptación de software de gestión",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "c79b9f621c",
-  "src": "Esquema Nacional de Seguridad · RD 311/2022",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "6365c6c947",
-  "src": "Obligatorio para el sector público y sus proveedores tecnológicos. Es hoy la llave del mercado público cloud español y el puente natural hacia el reconocimiento CADA mientras no exista el EUCS.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "c35ff48a4b",
   "src": "Certificar productos y servicios: activo diferencial.",
   "kind": "js",
@@ -6667,36 +8601,12 @@
   ]
  },
  {
-  "id": "17a713795a",
-  "src": "Certificación puente hacia la CADA",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "dd268514f7",
   "src": "Ley de gobernanza de la IA",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/ley-gobernanza-ia/index.html"
-  ]
- },
- {
-  "id": "f7ec8b3f47",
-  "src": "Proyecto de Ley Orgánica (caducado con la disolución de las Cortes, 6-10-2026)",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9d80407135",
-  "src": "Adaptaba el AI Act: AESIA como autoridad principal, sandbox, sanciones y uso de IA en el sector público estatal. Decayó con la disolución de las Cortes; el AI Act se aplica igualmente, pero sin régimen sancionador nacional.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6748,36 +8658,12 @@
   ]
  },
  {
-  "id": "f8dc4bc9fe",
-  "src": "Aplicación nacional del AI Act",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "11eb54ef5b",
   "src": "RD centros de datos",
   "kind": "js",
   "pages": [
    "regulacion/index.html",
    "regulacion/rd-centros-datos/index.html"
-  ]
- },
- {
-  "id": "bc17016fd6",
-  "src": "Real Decreto 1032/2026 de centros de datos (BOE 21-11-2026)",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "a9160c228a",
-  "src": "Para centros de 10 MW o más: el 80 % del consumo con renovables de la misma hora, clase A en eficiencia energética e hídrica y, para sistemas públicos de categoría alta, datos solo en la UE. En vigor desde el 22-11-2026; la patronal Spain DC lo recurrirá.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
   ]
  },
  {
@@ -6853,14 +8739,6 @@
  {
   "id": "0c50945d76",
   "src": "Coste y disponibilidad de capacidad local.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "401901275e",
-  "src": "Energía y permisos para centros de datos",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7003,8 +8881,16 @@
   ]
  },
  {
-  "id": "9676b09319",
-  "src": "Fin 2026 · Informe de progreso del Consejo",
+  "id": "f22de2e772",
+  "src": "8-12-2026 · DMA: AWS y Azure designados guardianes de acceso",
+  "kind": "js",
+  "pages": [
+   "regulacion/index.html"
+  ]
+ },
+ {
+  "id": "fcb3332ca9",
+  "src": "1-12-2026 · Informe de progreso del Consejo",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7123,82 +9009,8 @@
   ]
  },
  {
-  "id": "d9883de9ab",
-  "src": "Datos y Omnibus",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9e1c498be8",
-  "src": "Mercado",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html",
-   "regulacion/ehds/index.html",
-   "regulacion/ens/index.html"
-  ]
- },
- {
-  "id": "4fc9d6089f",
-  "src": "Copia de seguridad de nivel 2 para un hospital público",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "f78661fcc9",
   "src": "Cliente: salud",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "3e254d29c1",
-  "src": "Un integrador regional quiere ofrecer copia de seguridad gestionada a un hospital. La evaluación de riesgos clasifica la historia clínica como actividad de orden público: nivel 2 mínimo.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "f14a683b74",
-  "src": "Centro de datos establecido en la UE con personal en la UE",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "e53eeb37c8",
-  "src": "Almacenamiento y software de protección con soporte avanzado desde la UE",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ad47f92455",
-  "src": "Consola de gestión sin telemetría fuera de Europa",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "bb1dcbc15b",
-  "src": "SBOM de los componentes",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9ed5211550",
-  "src": "ENS categoría alta mientras no exista el certificado europeo",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7213,56 +9025,8 @@
   ]
  },
  {
-  "id": "880225fe79",
-  "src": "Una diputación provincial se convierte en dos mercados",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "eaf1a8b924",
   "src": "Cliente: sector público",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "11f7a11a5c",
-  "src": "Gestión tributaria, RR. HH., sede electrónica y atención a municipios. Primera evaluación de riesgos hacia 2029 (escenario base).",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "29b71c1796",
-  "src": "Tributos y algunos registros: probablemente orden público → nivel 2",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "03b314f659",
-  "src": "RR. HH., gestión documental y web institucional → nivel 1",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "42e15fd11c",
-  "src": "El integrador que conoce la evaluación antes del pliego propone una arquitectura mixta",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "e1e73a34a3",
-  "src": "El mayorista con ambas configuraciones validadas respalda varias ofertas",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7277,56 +9041,8 @@
   ]
  },
  {
-  "id": "1ac799597d",
-  "src": "Integrador de 60 empleados ante su primera licitación CADA",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "bdbcc60187",
   "src": "Integrador pyme",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b743052ace",
-  "src": "Especializado en ERP y servicios gestionados para industria y administración local. El pliego de 2029 exige nivel 1 para el servicio principal y nivel 2 para copia y recuperación.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "940b760169",
-  "src": "Nivel 1 propio: establecido en España, datos en centro nacional, subcontratistas declarados",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "bd7800e495",
-  "src": "Nivel 2: necesita operador acreditado, productos con soporte y telemetría UE y auditoría",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "47c36a8dc8",
-  "src": "Con configuración de referencia del mayorista, solo paga la auditoría de su operación",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "09633797d9",
-  "src": "Sin ella, se presenta en consorcio o como subcontratista",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7341,72 +9057,8 @@
   ]
  },
  {
-  "id": "c38b47404a",
-  "src": "Fabricante no europeo de almacenamiento ante el canal ibérico",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "2b41dfd0ed",
-  "src": "Producto técnicamente líder, gestión desde consola cloud en EE. UU. y soporte avanzado desde fuera de la UE.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "77885b0aa1",
-  "src": "Hoy: solo apto para nivel 1",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "7e7fab275e",
-  "src": "Activa región de gestión europea y modo desconectado",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "c47dba4a02",
-  "src": "Soporte de 2.º y 3.º nivel desde la UE, con accesos registrados",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "d459500e43",
-  "src": "Publica SBOM y política de vulnerabilidades CRA",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "167b73c1f5",
-  "src": "Rellena la ficha de soberanía y la entrega al mayorista",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "05d23f5a94",
   "src": "Pasa a sostener servicios de nivel 2 y el canal lo recomienda frente a competidores que no publican su ficha.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9414fc8abc",
-  "src": "Industria con visión artificial en planta",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7421,64 +9073,8 @@
   ]
  },
  {
-  "id": "321263a232",
-  "src": "Un fabricante de componentes quiere IA de control de calidad con imágenes de producción y datos de máquinas conectadas.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ec00c0036c",
-  "src": "AI Act: clasificar el caso de uso y documentar datos y modelo",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "2c0ba50bcd",
-  "src": "Data Act: derecho de acceso a los datos de las máquinas conectadas",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "ad3b6f723d",
-  "src": "Ejecutar el modelo en planta: el dato no sale del perímetro",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b6c0eed8c6",
-  "src": "Compartir indicadores con proveedores mediante un espacio de datos con políticas ODRL",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "1bc7477e83",
-  "src": "Si es entidad NIS2: evaluación CADA voluntaria de sus servicios",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "987fba8be9",
   "src": "IA doblemente conforme y datos compartidos sin entregarlos: ventaja frente a clientes que auditan su cadena.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "317c0e6b26",
-  "src": "Banco mediano revisa sus contratos cloud",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7493,232 +9089,8 @@
   ]
  },
  {
-  "id": "5519bf6cef",
-  "src": "DORA exige cláusulas de localización, acceso, auditoría y salida; el Data Act elimina los cargos por cambio desde el 12-1-2027.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "73127f21fa",
-  "src": "Registro de proveedores TIC y criticidad",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "d463fc3f34",
-  "src": "Un único paquete de evidencias DORA + CADA para cada proveedor",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "3d1afbf92d",
-  "src": "Plan de salida probado con las cláusulas tipo del Data Act",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b7d2c7cb7c",
-  "src": "IA sobre datos de clientes en local o en infraestructura UE",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "c31aaf27ad",
   "src": "El cumplimiento deja de ser un cuestionario por norma y pasa a ser un expediente reutilizable.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "7194a07aa5",
-  "src": "Repatriación de cargas",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "42137487dc",
-  "src": "Coste, control, CADA y Data Act devuelven cargas a entornos privados, híbridos o regionales: servidores, almacenamiento, redes y protección de datos.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "7c35800d10",
-  "src": "Nube privada y alternativas de virtualización",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b36e39a9ef",
-  "src": "El cierre del VCSP de Broadcom y los cambios de licencias empujan a evaluar plataformas alternativas, orientables desde el inicio a niveles de garantía.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "dd9a5917e5",
-  "src": "IA local",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "46c2b700eb",
-  "src": "La respuesta más directa a los niveles 2–3 para usos de IA: servidores con aceleradores, almacenamiento rápido y orquestación de modelos abiertos.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "80bbc31eb7",
-  "src": "Centros de datos regionales y edge",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "29f471be47",
-  "src": "Energía, frío, racks, servidores y redes; plantas, hospitales y nodos de espacios de datos encajan con la capilaridad del canal.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "4e4a976f2d",
-  "src": "Hardware europeo y eficiente",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "f37c34595f",
-  "src": "Arts. 14 y 32 de la CADA y la revisión del ecodiseño premian fabricación en la UE y eficiencia.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "b7b5673501",
-  "src": "Expediente de soberanía como servicio",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "230ae80e96",
-  "src": "Inventarios, flujos de datos, subcontratistas, cadena de software: servicio recurrente reutilizable en licitaciones y auditorías.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "8248bd7b7c",
-  "src": "Servicios gestionados de nivel 2",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "6217c4c525",
-  "src": "MSP con herramientas que mantienen los datos en la UE y SOC peninsular: el perfil del canal más afectado y que más crece.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "6a23db91b9",
-  "src": "Inventario de datos exportables, personalizaciones, cláusulas y pruebas de portabilidad, con documentación para el expediente.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "1fb541b5f5",
-  "src": "Marketplaces y ofertas privadas",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "be173aed80",
-  "src": "Reventa y ofertas multiparte en 30 mercados europeos; los partners generarán el 59 % de las ventas de marketplace hacia 2030.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "a5ba616ed2",
-  "src": "Financiación y pago por uso",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "e0df9e5ef1",
-  "src": "Renting y modelos as-a-service para repartir la inversión de proyectos de nivel 2–3.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "8d33c5b95c",
-  "src": "Consorcios y fondos europeos",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9432ce683e",
-  "src": "Financiación de Europa Digital, Horizonte Europa, CDTI y Red.es para pilotos de pilas abiertas, espacios de datos e IA soberana.",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "59f4b58591",
-  "src": "Formación y talento",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "4226d8edff",
-  "src": "Itinerarios de soberanía, AI Act y CRA para el canal: arquitectos, especialistas en cumplimiento y auditores.",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -7790,24 +9162,8 @@
   ]
  },
  {
-  "id": "4c6eb74f62",
-  "src": "Todas las fichas y guías de la sección",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
   "id": "4e5ff80c55",
   "src": "Afecta a:",
-  "kind": "js",
-  "pages": [
-   "regulacion/index.html"
-  ]
- },
- {
-  "id": "9f5e79ca1a",
-  "src": "Toda la cadena",
   "kind": "js",
   "pages": [
    "regulacion/index.html"
@@ -9005,14 +10361,6 @@
  {
   "id": "8ad7f03dd5",
   "src": "Fin del periodo de gracia del marcado legible por máquina (art. 50.2) para sistemas generativos comercializados antes del 2-8-2026. Se aplica la nueva prohibición de sistemas que generan imágenes íntimas no consentidas o material de abuso sexual infantil",
-  "kind": "html",
-  "pages": [
-   "regulacion/ai-act/index.html"
-  ]
- },
- {
-  "id": "d4cba8034e",
-  "src": "<span class=\"badge b-gra\">Inminente</span>",
   "kind": "html",
   "pages": [
    "regulacion/ai-act/index.html"
@@ -13950,14 +15298,6 @@
   ]
  },
  {
-  "id": "d2980a9e21",
-  "src": "Notificación de vulnerabilidades e incidentes",
-  "kind": "html",
-  "pages": [
-   "regulacion/cra/index.html"
-  ]
- },
- {
   "id": "516fe1aeeb",
   "src": "Se aplica a todos los productos en el ámbito del CRA, incluidos los comercializados antes de 2027. Se notifica una vez en la plataforma única de ENISA, que lo hace llegar al CSIRT coordinador del Estado del fabricante.",
   "kind": "html",
@@ -15972,8 +17312,8 @@
   ]
  },
  {
-  "id": "a624ebcec7",
-  "src": "<b>Francia:</b> la Asamblea Nacional aprobó el proyecto de ley Résilience (NIS2, entidades críticas y DORA) el 17-11-2026, por 464 votos a 64; falta la comisión mixta paritaria con el Senado. La ANSSI tiene su marco ReCyf como documento de trabajo.",
+  "id": "5b991f0ea6",
+  "src": "<b>Francia:</b> el Parlamento aprobó definitivamente la ley Résilience (NIS2, entidades críticas y DORA) el 15-12-2026; falta su promulgación. La ANSSI tiene su marco ReCyf como documento de trabajo.",
   "kind": "html",
   "pages": [
    "regulacion/nis2/index.html"
@@ -16092,8 +17432,8 @@
   ]
  },
  {
-  "id": "472ee8fc31",
-  "src": "Proyecto de ley <b>Résilience</b> (NIS2, entidades críticas y DORA): aprobado por la Asamblea Nacional el 17-11-2026, por 464 votos a 64; falta la comisión mixta paritaria con el Senado.",
+  "id": "bf2e886a7d",
+  "src": "Ley <b>Résilience</b> (NIS2, entidades críticas y DORA): aprobada definitivamente por el Parlamento el 15-12-2026 (Asamblea Nacional, 14-12; Senado, 15-12). Falta su promulgación y publicación en el Diario Oficial.",
   "kind": "html",
   "pages": [
    "regulacion/nis2/index.html"
@@ -17079,14 +18419,6 @@
  {
   "id": "456a344142",
   "src": "Identificación de activos TIC clave",
-  "kind": "html",
-  "pages": [
-   "regulacion/csa2-eucs/index.html"
-  ]
- },
- {
-  "id": "afad0b4187",
-  "src": "Designación",
   "kind": "html",
   "pages": [
    "regulacion/csa2-eucs/index.html"
@@ -19493,8 +20825,8 @@
   ]
  },
  {
-  "id": "5dc76efb94",
-  "src": "<span class=\"badge b-pro\">Decisión pendiente</span>",
+  "id": "ca94421518",
+  "src": "<span class=\"badge b-vig\">Designados</span>",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -19509,16 +20841,16 @@
   ]
  },
  {
-  "id": "374d069ff2",
-  "src": "La Comisión considera de forma preliminar que <b>Amazon Web Services</b> y <b>Microsoft Azure</b> deben ser <b>guardianes de acceso</b> de la Ley de Mercados Digitales (DMA). Si lo confirma, tendrán seis meses para cumplir obligaciones de <b>interoperabilidad, portabilidad de datos y no autopreferencia</b>, incluidas sus herramientas de IA.",
+  "id": "db721c70d5",
+  "src": "La Comisión ha designado a <b>Amazon Web Services</b> y <b>Microsoft Azure</b> <b>guardianes de acceso</b> de la Ley de Mercados Digitales (DMA) por sus servicios de nube (8-12-2026). Tienen seis meses para cumplir obligaciones de <b>interoperabilidad, portabilidad de datos y no autopreferencia</b>, incluidas sus herramientas de IA.",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
   ]
  },
  {
-  "id": "eb94d7906f",
-  "src": "A 14-11-2026 no hay decisión publicada. La prensa, citando a Bloomberg, sitúa la designación en noviembre de 2026; la Comisión no ha fijado fecha. Algunos titulares dieron por «designados» a AWS y Azure en junio: era una conclusión preliminar.",
+  "id": "bde8ef045e",
+  "src": "Designación del 8-12-2026 (comunicado IP/26/2704). Es la primera en la nube. La investigación sobre si las obligaciones de la DMA sirven para la nube sigue abierta.",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -19605,8 +20937,8 @@
   ]
  },
  {
-  "id": "de50ea78f3",
-  "src": "Seis meses desde la designación",
+  "id": "0f17d1d892",
+  "src": "Seis meses desde la designación del 8-12-2026",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -19790,29 +21122,11 @@
   ]
  },
  {
-  "id": "f4919287f3",
-  "src": "<b>Nov. 2026</b>",
-  "kind": "html",
-  "pages": [
-   "regulacion/dma-nube/index.html",
-   "regulacion/rd-centros-datos/index.html"
-  ]
- },
- {
-  "id": "099aaee755",
-  "src": "Decisión final prevista, según la prensa; doce meses desde la apertura",
+  "id": "e108284bc6",
+  "src": "Designación de AWS y Azure como guardianes de acceso",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
-  ]
- },
- {
-  "id": "808c26a46c",
-  "src": "<span class=\"badge b-gra\">Pendiente</span>",
-  "kind": "html",
-  "pages": [
-   "regulacion/dma-nube/index.html",
-   "regulacion/ley-gobernanza-ia/index.html"
   ]
  },
  {
@@ -19840,16 +21154,16 @@
   ]
  },
  {
-  "id": "15e84995d9",
-  "src": "<b>~Mediados 2027</b>",
+  "id": "bd2ac6bdb7",
+  "src": "<b>Jun. 2027</b>",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
   ]
  },
  {
-  "id": "c4bab779fd",
-  "src": "Fin del plazo de seis meses para cumplir, si la designación llega en noviembre",
+  "id": "01ff86d970",
+  "src": "Fin del plazo de seis meses para cumplir",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -19960,8 +21274,8 @@
   ]
  },
  {
-  "id": "d9a41d8246",
-  "src": "Amazon y Microsoft ya son guardianes de acceso por otros servicios (Amazon por su mercado en línea y publicidad; Microsoft por Windows y LinkedIn). La designación añadiría la nube a su lista.",
+  "id": "9511f384df",
+  "src": "Amazon y Microsoft ya son guardianes de acceso por otros servicios (Amazon por su mercado en línea y publicidad; Microsoft por Windows y LinkedIn). La designación añade la nube a su lista.",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -20048,8 +21362,8 @@
   ]
  },
  {
-  "id": "34ed9429ec",
-  "src": "Las conclusiones preliminares no prejuzgan el resultado. Si se confirman, la Comisión adoptará decisiones de designación para los servicios de nube de Amazon y Microsoft.",
+  "id": "b6b72e4535",
+  "src": "Las conclusiones preliminares del 25-6-2026 se confirmaron el 8-12-2026 con la designación de los servicios de nube de Amazon y Microsoft.",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -20523,16 +21837,16 @@
   ]
  },
  {
-  "id": "718a62818d",
-  "src": "<span class=\"k\">Nov. 2026</span>Decisión",
+  "id": "c7dbe472ed",
+  "src": "<span class=\"k\">Jun. 2027</span>Cumplimiento",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
   ]
  },
  {
-  "id": "246e272b58",
-  "src": "Leer el alcance exacto de la designación cuando se publique.",
+  "id": "675894de49",
+  "src": "Comprobar qué cambian AWS y Azure en contratos, salida e interoperabilidad.",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -20627,8 +21941,8 @@
   ]
  },
  {
-  "id": "1d15888f45",
-  "src": "Calendario · <a href=\"https://thenextweb.com/news/eu-set-to-name-aws-and-azure-dma-gatekeepers-in-november\">The Next Web: decisión prevista en noviembre</a>",
+  "id": "b9724bda69",
+  "src": "Calendario · <a href=\"https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf\">Comisión Europea · IP/26/2704: primeros guardianes de acceso en la nube (8-12-2026)</a>",
   "kind": "html",
   "pages": [
    "regulacion/dma-nube/index.html"
@@ -27775,14 +29089,6 @@
   ]
  },
  {
-  "id": "9563238f7c",
-  "src": "<b>Oct. 2028</b>",
-  "kind": "html",
-  "pages": [
-   "regulacion/factura-electronica/index.html"
-  ]
- },
- {
   "id": "ce2e207f20",
   "src": "VERI*FACTU para todos los obligados, si se aprueba el aplazamiento (hoy: 1-1-2027 y 1-7-2027)",
   "kind": "html",
@@ -27993,14 +29299,6 @@
  {
   "id": "3c05ff87fd",
   "src": "RD 1007/2023 · Orden HAC/1177/2024",
-  "kind": "html",
-  "pages": [
-   "regulacion/factura-electronica/index.html"
-  ]
- },
- {
-  "id": "574c02b431",
-  "src": "VERI*FACTU",
   "kind": "html",
   "pages": [
    "regulacion/factura-electronica/index.html"
@@ -29857,6 +31155,14 @@
   ]
  },
  {
+  "id": "808c26a46c",
+  "src": "<span class=\"badge b-gra\">Pendiente</span>",
+  "kind": "html",
+  "pages": [
+   "regulacion/ley-gobernanza-ia/index.html"
+  ]
+ },
+ {
   "id": "48063a5177",
   "src": "Mientras no haya ley",
   "kind": "html",
@@ -30617,8 +31923,8 @@
   ]
  },
  {
-  "id": "fd617c5b7e",
-  "src": "Ya es norma. El Consejo de Ministros aprobó el Real Decreto 1032/2026 el 20-11-2026. Se publicó en el BOE el 21-11-2026 y está en vigor desde el 22-11-2026. La patronal Spain DC ha anunciado que lo recurrirá.",
+  "id": "d4113629c4",
+  "src": "Ya es norma. El Consejo de Ministros aprobó el Real Decreto 1032/2026 el 20-11-2026. Se publicó en el BOE el 21-11-2026 y está en vigor desde el 22-11-2026. Está recurrido ante el Tribunal Supremo por Spain DC, Merlin Properties y el Gobierno de Aragón. El Supremo admitió los recursos y no lo suspendió de urgencia (auto de 24-11-2026). Decidirá sobre la suspensión cautelar tras oír al Gobierno. Mientras tanto, el real decreto se aplica.",
   "kind": "html",
   "pages": [
    "regulacion/rd-centros-datos/index.html"
@@ -30867,6 +32173,14 @@
  {
   "id": "72c72e63b9",
   "src": "Texto revisado enviado al Consejo de Estado",
+  "kind": "html",
+  "pages": [
+   "regulacion/rd-centros-datos/index.html"
+  ]
+ },
+ {
+  "id": "f4919287f3",
+  "src": "<b>Nov. 2026</b>",
   "kind": "html",
   "pages": [
    "regulacion/rd-centros-datos/index.html"
@@ -31353,8 +32667,8 @@
   ]
  },
  {
-  "id": "03221f6c66",
-  "src": "Recurrirá el real decreto",
+  "id": "3ca74affc4",
+  "src": "Recurso ante el Supremo, admitido (3-12-2026)",
   "kind": "html",
   "pages": [
    "regulacion/rd-centros-datos/index.html"
@@ -31819,6 +33133,14 @@
  {
   "id": "50126bb682",
   "src": "Prensa · <a href=\"https://www.mobileworldlive.com/?p=515095\">Mobile World Live: la disolución y el decreto</a>",
+  "kind": "html",
+  "pages": [
+   "regulacion/rd-centros-datos/index.html"
+  ]
+ },
+ {
+  "id": "e005ed11ad",
+  "src": "Prensa · <a href=\"https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1271770\">Europa Press (Iustel): el Supremo admite los recursos (3-12-2026)</a>",
   "kind": "html",
   "pages": [
    "regulacion/rd-centros-datos/index.html"

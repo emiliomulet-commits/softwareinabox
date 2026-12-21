@@ -72,12 +72,12 @@ NAT = {
    ("B2B-e-facturatie", [
      "Verplicht sinds <b>1-1-2026</b> tussen in België gevestigde ondernemingen (tolerantie tot 31-3-2026); een pdf volstaat niet meer.",
      "Formaat <b>Peppol BIS 3.0</b> via het vierhoeksmodel.",
-     "Bijna realtime e-reporting vanaf <b>1-1-2028</b>, ter vervanging van de jaarlijkse klantenlisting.",
+     "Bijna realtime e-reporting vanaf <b>1-1-2028</b>, ter vervanging van de jaarlijkse klantenlisting. De Kamer keurde de wet goed op 3-12-2026. De Kamer keurde de wet goed op 3-12-2026.",
      "Boetes van 1.500, 3.000 en 5.000 €."]),
    ("Als u ook in Spanje verkoopt",
      "Voor Spaanse klanten gelden de Spaanse termijnen (oktober 2027 en 2028). Een Peppol-systeem conform EN 16931 dekt beide landen.")],
    srctitle=SRC, srcs=[("FOD Financiën", "eFactuur: FOD Financiën", "https://efactuur.belgium.be/"),
-                       ("Analyse", "VATCalc: Peppol B2B 2026 en e-reporting 2028", "https://www.vatcalc.com/belgium/belgium-e-invoicing-proposal/")])},
+                       ("Analyse", "Deloitte: België keurt e-reporting vanaf 1-1-2028 goed (4-12-2026)", "https://www.deloitte.com/be/en/services/tax/blogs/belgium-adopts-near-real-time-e-reporting-as-from-1-january-2028.html")])},
 "ens": {"sec": S_("België", "En in België?", [
    ("CyberFundamentals", [
      "Het <b>CCB</b> ontwikkelde een eigen conformiteitskader, <b>CyberFundamentals (CyFun®)</b>, met verificatie of certificering per categorie.",

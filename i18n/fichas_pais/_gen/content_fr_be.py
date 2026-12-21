@@ -72,12 +72,12 @@ NAT = {
    ("Facture électronique B2B", [
      "Obligatoire depuis le <b>1-1-2026</b> entre entreprises établies en Belgique (tolérance jusqu'au 31-3-2026) ; le PDF ne suffit plus.",
      "Format <b>Peppol BIS 3.0</b> sur le réseau à quatre coins.",
-     "E-reporting quasi en temps réel à partir du <b>1-1-2028</b>, qui remplace le listing clients annuel.",
+     "E-reporting quasi en temps réel à partir du <b>1-1-2028</b>, qui remplace le listing clients annuel. La Chambre a adopté la loi le 3-12-2026. La Chambre a adopté la loi le 3-12-2026.",
      "Amendes de 1 500, 3 000 et 5 000 €."]),
    ("Si vous vendez aussi en Espagne",
      "Les factures aux clients espagnols suivent le calendrier espagnol (octobre 2027 et 2028). Un système Peppol conforme à EN 16931 couvre les deux pays.")],
    srctitle=SRC, srcs=[("SPF Finances", "eFacture : SPF Finances", "https://efacture.belgium.be/"),
-                       ("Analyse", "VATCalc : Peppol B2B 2026 et e-reporting 2028", "https://www.vatcalc.com/belgium/belgium-e-invoicing-proposal/")])},
+                       ("Analyse", "Deloitte : la Belgique adopte l'e-reporting à partir du 1-1-2028 (4-12-2026)", "https://www.deloitte.com/be/en/services/tax/blogs/belgium-adopts-near-real-time-e-reporting-as-from-1-january-2028.html")])},
 "ens": {"sec": S_("Belgique", "Et en Belgique ?", [
    ("CyberFundamentals", [
      "Le <b>CCB</b> a créé son propre cadre de conformité, <b>CyberFundamentals (CyFun®)</b>, avec vérification ou certification selon la catégorie.",

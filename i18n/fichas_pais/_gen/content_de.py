@@ -53,13 +53,16 @@ EU = {
 "eco": {
  "sec": S_("Deutschland", "Rechenzentren in Deutschland: das EnEfG", [
    ("Energieeffizienzgesetz (EnEfG)", [
-     "PUE von höchstens <b>1,2</b> für neue Rechenzentren ab dem 1-7-2026; die Reform gibt vier Jahre Zeit, den Wert zu erreichen.",
-     "Bestand: geltend PUE 1,5 ab 2027 und 1,3 ab 2030; die Reform sieht 1,6 und 1,4 vor.",
+     "Nach der Reform: PUE höchstens <b>1,2</b> für neue Rechenzentren (Betrieb ab 1-7-2026) ab 10 MW IT-Leistung, <b>1,3</b> darunter; vier Jahre Zeit nach der Inbetriebnahme.",
+     "Bestand: geltend PUE 1,5 ab 2027 und 1,3 ab 2030; die Reform setzt 1,6 ab 1-7-2027 und 1,4 ab 1-7-2030.",
+     "Strom zu 100 % aus erneuerbaren Energien ab 1-1-2028 (ab 10 MW) bzw. 1-1-2030 (darunter); bisher ab 1-1-2027.",
      "Die Schwelle steigt von 300 kW Anschlussleistung auf 500 kW IT-Leistung; die Auskunftspflicht gegenüber Wärmenetzbetreibern entfällt.",
      "Meldungen an das Energieeffizienzregister des Bundes."]),
    ("Stand",
-     "Die Bundesregierung hat die Reform am 24-6-2026 beschlossen; sie liegt im Bundestag. Zusammen mit der europäischen A–G-Einstufung ist das EnEfG der höchste Maßstab für neue Rechenzentren in der EU.")]),
+     "Der Bundestag hat die Reform am 10-12-2026 beschlossen (Drs. 21/9668). Am 18-12-2026 stand sie auf der Tagesordnung des Bundesrats; die Verkündung steht aus. Zusammen mit der europäischen A–G-Einstufung ist das EnEfG der höchste Maßstab für neue Rechenzentren in der EU.")]),
  "src": [("Deutschland", "§ 11 EnEfG: Energieeffiziente Rechenzentren", "https://www.gesetze-im-internet.de/enefg/__11.html"),
+         ("Deutschland", "Bundestag: Drucksache 21/9668 (Beschlussempfehlung, 10-12-2026)", "https://dserver.bundestag.de/btd/21/096/2109668.pdf"),
+         ("Deutschland", "Bundestag: Drucksache 21/9668 (Beschlussempfehlung, 10-12-2026)", "https://dserver.bundestag.de/btd/21/096/2109668.pdf"),
          ("Deutschland", "Gleiss Lutz: Gesetzentwurf zur Änderung des EnEfG", "https://www.gleisslutz.com/de/know-how/update-rechenzentren-gesetzentwurf-zur-aenderung-des-energieeffizienzgesetzes-liegt-vor"),
          ("Deutschland", "CMS: EnEfG-Novelle bringt Entlastung für Rechenzentren", "https://cms.law/de/deu/legal-updates/enefg-novelle-bringt-entlastung-fuer-rechenzentren")],
  "RX": [(ECO_ROW, "<tr><td><b>EnEfG</b></td><td>Deutsche Effizienzvorgaben für Rechenzentren (PUE, Abwärme, erneuerbare Energie).</td></tr>")]},
@@ -110,13 +113,15 @@ NAT = {
                        ("Analyse", "LTO: Das Gesetz hinter dem AI Act tritt in Kraft", "https://www.lto.de/recht/hintergruende/h/kuenstliche-intelligenz-ai-act-ki-mg-aufsicht-bussgeld")])},
 "rd-centros-datos": {"sec": S_("Deutschland", "Und in Deutschland? Das EnEfG", [
    ("Vorgaben für Rechenzentren", [
-     "PUE höchstens <b>1,2</b> für neue Rechenzentren; Bestand geltend 1,5 ab 2027 und 1,3 ab 2030 (Reform: 1,6 und 1,4).",
+     "PUE höchstens <b>1,2</b> für neue Rechenzentren ab 10 MW (Reform: 1,3 darunter); Bestand geltend 1,5 ab 2027 und 1,3 ab 2030 (Reform: 1,6 und 1,4).",
      "Pflicht zu erneuerbarem Strom und zur Abwärmenutzung; die Reform streicht die Auskunftspflicht gegenüber Wärmenetzbetreibern.",
-     "Die Reform (Kabinett 24-6-2026) hebt die Schwelle von 300 kW auf 500 kW IT-Leistung an und liegt im Bundestag.",
+     "Die Reform hebt die Schwelle von 300 kW auf 500 kW IT-Leistung an. Der Bundestag hat sie am 10-12-2026 beschlossen; am 18-12-2026 stand sie im Bundesrat auf der Tagesordnung.",
      "Erste nationale Rechenzentrumsstrategie vom 18-3-2026."]),
    ("Im Vergleich",
      "Deutschland regelt Effizienz statt Netzzugang: Es gibt keine Bedingung wie die spanische Verknüpfung des Netzanschlusses mit Erneuerbaren, Klasse A und Datensouveränität. Wer in beiden Ländern baut, muss mit dem deutschen PUE und den spanischen Netzauflagen planen.")],
    srctitle=SRC, srcs=[("Gesetz", "§ 11 EnEfG", "https://www.gesetze-im-internet.de/enefg/__11.html"),
+                       ("Bundestag", "EU-Vorgaben zur Energieeffizienz in deutsches Recht umgesetzt (10-12-2026)", "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energieeffizienz-1243980"),
+                       ("Bundestag", "EU-Vorgaben zur Energieeffizienz in deutsches Recht umgesetzt (10-12-2026)", "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-energieeffizienz-1243980"),
                        ("Strategie", "Gleiss Lutz: Bundesregierung beschließt Rechenzentrumsstrategie", "https://www.gleisslutz.com/de/know-how/update-rechenzentren-bundesregierung-beschliesst-erste-nationale-rechenzentrumsstrategie"),
                        ("Analyse", "Cloudmagazin: EnEfG-Novelle lockert PUE-Grenzen", "https://www.cloudmagazin.com/2026/07/06/enefg-novelle-rechenzentren-pflichten-gelockert/")])},
 }

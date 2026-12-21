@@ -25,8 +25,8 @@
  ["Hvem fører tilsyn med kritiske IKT-udbydere?", "De europæiske tilsynsmyndigheder EBA, EIOPA og ESMA. Den 18.11.2025 udpegede de 19 kritiske tredjepartsudbydere af IKT-tjenester, som kan pålægges tvangsbøder på op til 1 % af deres gennemsnitlige globale dagsomsætning."]
 ],
 "dma-nube": [
- ["Er AWS og Azure udpeget efter DMA?", "Kommissionen konkluderede foreløbigt den 25.6.2026, at de bør være gatekeepere for deres cloudtjenester. Den formelle udpegning er endnu ikke sket."],
- ["Hvad skulle AWS og Azure overholde?", "Forpligtelser om interoperabilitet, dataportabilitet og forbud mod selvpræference, også for deres AI-værktøjer, senest seks måneder efter udpegningen."],
+ ["Er AWS og Azure udpeget efter DMA?", "Ja. Kommissionen udpegede dem den 8.12.2026 for deres cloudtjenester efter den foreløbige konklusion af 25.6.2026."],
+ ["Hvad skal AWS og Azure overholde?", "Forpligtelser om interoperabilitet, dataportabilitet og forbud mod selvpræference, også for deres AI-værktøjer. De har seks måneder fra udpegningen."],
  ["Hvilke bøder indeholder DMA?", "Kun Europa-Kommissionen håndhæver den. Bøderne kan nå 10 % af den globale omsætning og 20 % ved gentagne overtrædelser."]
 ],
 "ehds": [
